@@ -75,4 +75,6 @@ Per the Space-Track.org User Agreement, **no raw Space-Track GP/TLE rows are inc
 
 ## Permanent Archival & Citation
 
+[![DOI](https://zenodo.org/badge/github/1503522268.svg)](https://doi.org/10.5281/zenodo.25425300)
+
 Cite the fixed Zenodo release DOI (see `CITATION.cff`) rather than a mutable GitHub branch.

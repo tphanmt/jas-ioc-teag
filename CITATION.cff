@@ -3,6 +3,7 @@ message: "If you use this software, benchmark dataset, or reproducibility archiv
 title: "jas-ioc-teag: Mechanism-Specific Prospective Threat Assessment for Co-Orbital RPO (Reproducibility Release)"
 version: "1.0.0"
 date-released: "2026-12-19"
+doi: 10.5281/zenodo.25425300
 license: "MIT"
 authors:
   - family-names: "Phan"
