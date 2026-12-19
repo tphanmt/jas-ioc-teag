@@ -1,0 +1,22 @@
+[
+  {
+    "contact_reachability_authorized": false,
+    "conversion_unit": "m",
+    "eligibility": "retrospective_only_no_precutoff_dissemination_proof",
+    "epoch": "2020-02-24 approximately17:30UTC; observation table ends17:27:10",
+    "historical_public_available_by": null,
+    "kind": "published_reported_angular_separation",
+    "measurement_id": "M01",
+    "native_frame": "image-plane relative astrometry; GaiaDR2 calibration as described",
+    "original_images": null,
+    "original_time_series": null,
+    "processing_model": "StarView with GaiaDR2 as reported; not rerun",
+    "proposition_id": "P14",
+    "provider": "DTA observing team",
+    "reported_approximate_projected_conversion": 500,
+    "source_id": "S11",
+    "uncertainty": "paper gives random relative-astrometry generally below0.1arcsec; full time-dependent covariance not obtained",
+    "unit": "arcsec",
+    "value": 2.8
+  }
+]

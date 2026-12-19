@@ -1,0 +1,33 @@
+{
+  "acceptance": "Evidence-limited historical research and computational verification; independent scientific validation and full physical reconstruction incomplete",
+  "comparison_role_counts": {
+    "baseline": 54,
+    "no_op_control": 4,
+    "substantive_alternative": 12
+  },
+  "computationally_incomplete": 0,
+  "counts_overlap": "Logical/qualitative/withheld/evidence-limited/review-pending facets overlap",
+  "evidence_limited": 56,
+  "executed_authorized_numerical": 0,
+  "executed_logical": 56,
+  "executed_qualitative": 48,
+  "execution_counts": {
+    "executed": 56,
+    "not_executed_missing_snapshot": 14
+  },
+  "failed_computation": 0,
+  "failed_software_validation": 0,
+  "independently_adjudicated_reference_count": 0,
+  "missing_or_unvalidated_physical_model": 70,
+  "not_executed": 14,
+  "pending_independent_scientific_adjudication": 70,
+  "provisional_retrospective_counts": {
+    "contradicted": 0,
+    "not_evaluable": 2,
+    "scope_mismatch": 2,
+    "supported": 2,
+    "unresolved": 4
+  },
+  "total_planned_configurations": 70,
+  "withheld_numerical": 70
+}

@@ -1,0 +1,47 @@
+{
+  "approval_query_id": "inv_1fJYgmW5X8FK1BtGS96eEsVUToU2HFmlUt:call_8410649544611998511",
+  "approval_recorded_utc": "2026-12-18T04:20:07Z",
+  "bound_assessed_norad_id": 68762,
+  "bound_frozen_comparison_registry_sha256": "ebdffdaca8c8ace0d20fe76f6da14eff4efdd05cdb28312d4cc410413c06f67a",
+  "bound_frozen_design_manifest_sha256": "e2fa7fe6ada6ed974169ecce50b36a037e193cbb722f603b3526c3e5c570894f",
+  "bound_local_frame_reference_norad_id": 59103,
+  "bound_private_spacetrack_csv_sha256": "6b9d572e15e7425665b79e78050478faa437f19af610082080515a7947bc4fe4",
+  "bound_sealed_protocol_sha256": "392fe5482e5a19c4b692f105d9df23ef912c2a7e9dd34ba229e450895e324d20",
+  "bound_target_norad_id": 59103,
+  "bound_v0_6_1_crosswalk_sha256": "d766bb9d25f5026537e8cfec838bdb62ef13e3f3181aba53f86ea5ca60acdfec",
+  "conditional_24h_subwindows_approved": false,
+  "downstream_non_evaluation": {
+    "c2_status": "not_evaluated_in_P3A",
+    "intent_status": "not_evaluated_in_P3A",
+    "k1_status": "not_evaluated_in_P3A",
+    "numerical_teag_status": "not_evaluated_in_P3A",
+    "o2_status": "not_evaluated_in_P3A"
+  },
+  "external_reference_coverage_sha256": "4210a04b99beba0002ea29110be9bc22c159ac6badbda6e33f752ed16cd6dd83",
+  "external_vallado_reference": {
+    "out_sha256": "687bf28dbe52df86e8e60ab5cb4a08d1aa3dbcaf4e63b1f7ab95f044fbe3833b",
+    "points_verified": 68,
+    "satellites_verified": [
+      "00005",
+      "06251",
+      "28057",
+      "33333"
+    ],
+    "tle_sha256": "d246d1d9d768ace445a38a965713fa9ba52d80fd8a41a0502ff83d7acffe2881"
+  },
+  "p3a_execution_approved": true,
+  "pinned_runtime": {
+    "numpy": "2.5.5",
+    "python": "3.13.11",
+    "sgp4": "2.27"
+  },
+  "real_h3_propagation_executed": false,
+  "source_specific_permission_approved": true,
+  "standalone_test_command": "PYTHONDONTWRITEBYTECODE=1 python -m unittest -v validation/run_p3a_validation.py",
+  "status": "APPROVED_FOR_INITIAL_REAL_DATA_P3A_EXECUTION",
+  "validation_suite_passed": true,
+  "validation_suite_sha256": "0f735fc54f9383877c0b1d6092f38564ba8867e1c8b8d90a62ca31faaf349fe9",
+  "validation_tests_passed": 11,
+  "version": "H3-p3a-exec-ready/0.6.7-rc2",
+  "workflow_module_sha256": "2eef8acfe2ac3686fa5167bcb3cb766c284ecc1e732d68f8afc978568dc75a44"
+}

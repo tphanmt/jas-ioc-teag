@@ -1,0 +1,6 @@
+label,aggregate_surprisal,information_content,signed_width_reduction
+O evidence,1.6094379124341003,0.8,0.0
+C evidence,1.6094379124341003,0.8,0.0
+I evidence,1.6094379124341003,0.8,0.8
+Nonbinding,0.13862943611198905,0.12944943670387585,0.0
+Uniform cap,1.6094379124341003,0.8,-0.8

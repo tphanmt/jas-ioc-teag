@@ -1,0 +1,986 @@
+[
+  {
+    "assessment_id": "P1:duplicates",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:O"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "P2:repeated_reporting",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:O"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "P3:two_origins",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:observation_one",
+      "constraint:observation_two"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "P4:qualified",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:O"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "P5:shared_solution",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:O_one",
+      "constraint:O_two"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "P6:unresolved",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "D7:unresolved",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "ASSERT:assertion_semantics",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "D1:first",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:O"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "D1:repeated",
+    "changed_upstream": [],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [],
+    "kind": "duplicate_ingestion",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": "D1:first",
+    "reason": "Same atomic object resubmitted",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": [
+      "constraint:O"
+    ]
+  },
+  {
+    "assessment_id": "D2:repeated",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:O"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "D3:one",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:O1"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "D3:both",
+    "changed_upstream": [],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [],
+    "kind": "new_evidence",
+    "new_numerical_constraints": [
+      "constraint:O2"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": "D3:one",
+    "reason": "Separate observation, same numerical kernel",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": [
+      "constraint:O1"
+    ]
+  },
+  {
+    "assessment_id": "D4:qualified",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:O"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "D5:initial",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:hard_C_B",
+      "constraint:hard_I",
+      "constraint:hard_O_B"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "D5:authorized_only",
+    "changed_upstream": [],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [],
+    "kind": "new_evidence",
+    "new_numerical_constraints": [
+      "constraint:O_A"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": "D5:initial",
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": [
+      "constraint:hard_C_B",
+      "constraint:hard_I",
+      "constraint:hard_O_B"
+    ]
+  },
+  {
+    "assessment_id": "D5:invalid_capability",
+    "changed_upstream": [],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [],
+    "kind": "invalid_authorization",
+    "new_numerical_constraints": [
+      "constraint:unsupported_C"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": "D5:authorized_only",
+    "reason": "Intentionally accept unsupported inference",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": [
+      "constraint:O_A",
+      "constraint:hard_C_B",
+      "constraint:hard_I",
+      "constraint:hard_O_B"
+    ]
+  },
+  {
+    "assessment_id": "D6:conflict",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:negative",
+      "constraint:positive"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "D8:joint_relation",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:joint"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "R1:original",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:I",
+      "constraint:O_A"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "R1:withdraw_C",
+    "changed_upstream": [
+      "evidence:C_A"
+    ],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [
+      17,
+      19,
+      25,
+      27
+    ],
+    "kind": "evidence_withdrawal",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [
+      "R1:original",
+      "R1:withdraw_C",
+      "constraint:C_A",
+      "product:route:C_A:1",
+      "proposition:C_A",
+      "route:C_A:1"
+    ],
+    "previous_assessment_id": "R1:original",
+    "reason": "Stipulated withdrawal of Capability observation",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [
+      "constraint:C_A"
+    ],
+    "retained_numerical_constraints": [
+      "constraint:I",
+      "constraint:O_A"
+    ]
+  },
+  {
+    "assessment_id": "R2:original",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:C",
+      "constraint:I",
+      "constraint:O"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "R2:withdraw_shared",
+    "changed_upstream": [
+      "root:shared"
+    ],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      25,
+      27
+    ],
+    "kind": "root_withdrawal",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [
+      "R2:original",
+      "R2:withdraw_shared",
+      "constraint:C",
+      "constraint:O",
+      "evidence:shared",
+      "product:route:C:1",
+      "product:route:O:1",
+      "proposition:C",
+      "proposition:O",
+      "route:C:1",
+      "route:O:1"
+    ],
+    "previous_assessment_id": "R2:original",
+    "reason": "Shared root withdrawn; all descendants reconsidered",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [
+      "constraint:C",
+      "constraint:O"
+    ],
+    "retained_numerical_constraints": [
+      "constraint:I"
+    ]
+  },
+  {
+    "assessment_id": "R2_ALT:original",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:C",
+      "constraint:I",
+      "constraint:O"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "R2_ALT:withdraw_shared",
+    "changed_upstream": [
+      "root:shared"
+    ],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [
+      17,
+      19,
+      25,
+      27
+    ],
+    "kind": "root_withdrawal",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [
+      "R2_ALT:original",
+      "R2_ALT:withdraw_shared",
+      "constraint:C",
+      "constraint:O",
+      "evidence:shared",
+      "product:route:C:1",
+      "product:route:O:1",
+      "proposition:C",
+      "proposition:O",
+      "route:C:1",
+      "route:O:1"
+    ],
+    "previous_assessment_id": "R2_ALT:original",
+    "reason": "Shared root withdrawn; all descendants reconsidered",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [
+      "constraint:C"
+    ],
+    "retained_numerical_constraints": [
+      "constraint:I",
+      "constraint:O"
+    ]
+  },
+  {
+    "assessment_id": "R3:original",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:I",
+      "constraint:O_A"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "R3:corrected",
+    "changed_upstream": [
+      "source:I:v1"
+    ],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [
+      20,
+      22,
+      28,
+      30
+    ],
+    "kind": "source_correction",
+    "new_numerical_constraints": [
+      "constraint:I_corrected"
+    ],
+    "potentially_affected_descendants": [
+      "R3:corrected",
+      "R3:original",
+      "constraint:I",
+      "constraint:I_corrected",
+      "evidence:I",
+      "evidence:I_corrected",
+      "product:route:I:1",
+      "product:route:I_corrected:1",
+      "proposition:I",
+      "proposition:I_corrected",
+      "route:I:1",
+      "route:I_corrected:1",
+      "source:I:v2"
+    ],
+    "previous_assessment_id": "R3:original",
+    "reason": "Explicit correction supersedes prior Intent assertion",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [
+      "constraint:I"
+    ],
+    "retained_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:O_A"
+    ]
+  },
+  {
+    "assessment_id": "R3:invalid_concurrent",
+    "changed_upstream": [],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [],
+    "kind": "invalid_source_versioning",
+    "new_numerical_constraints": [
+      "constraint:I"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": "R3:corrected",
+    "reason": "Intentionally retain superseded assertion",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:I_corrected",
+      "constraint:O_A"
+    ]
+  },
+  {
+    "assessment_id": "R4:hard_restriction",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:I"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "R4:withdrawn",
+    "changed_upstream": [
+      "evidence:I"
+    ],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27,
+      29,
+      31
+    ],
+    "kind": "hard_restriction_withdrawal",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [
+      "R4:hard_restriction",
+      "R4:withdrawn",
+      "constraint:I",
+      "product:route:I:1",
+      "proposition:I",
+      "route:I:1"
+    ],
+    "previous_assessment_id": "R4:hard_restriction",
+    "reason": "Stipulated hard restriction withdrawn",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [
+      "constraint:I"
+    ],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "R5:invalid_rule",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:O_A",
+      "constraint:hard_C_B",
+      "constraint:hard_I",
+      "constraint:hard_O_B",
+      "constraint:unsupported_C"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "R5:rule_revoked",
+    "changed_upstream": [
+      "rule:bad:v1"
+    ],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [
+      17
+    ],
+    "kind": "rule_revision",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [
+      "R5:invalid_rule",
+      "R5:rule_revoked",
+      "constraint:unsupported_C",
+      "product:route:unsupported_C:1",
+      "proposition:unsupported_C",
+      "route:unsupported_C:1"
+    ],
+    "previous_assessment_id": "R5:invalid_rule",
+    "reason": "Revoke unsupported inference; source and Opportunity route unchanged",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [
+      "constraint:unsupported_C"
+    ],
+    "retained_numerical_constraints": [
+      "constraint:O_A",
+      "constraint:hard_C_B",
+      "constraint:hard_I",
+      "constraint:hard_O_B"
+    ]
+  },
+  {
+    "assessment_id": "R6:public12",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "information_cutoff_comparison",
+    "new_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:O_A"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Fixed absolute horizon; only information eligibility changes",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "R6:acquired12",
+    "changed_upstream": [],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [],
+    "kind": "information_cutoff_comparison",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": "R6:public12",
+    "reason": "Fixed absolute horizon; only information eligibility changes",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:O_A"
+    ]
+  },
+  {
+    "assessment_id": "R6:public15",
+    "changed_upstream": [],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [],
+    "kind": "information_cutoff_comparison",
+    "new_numerical_constraints": [
+      "constraint:I"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": "R6:acquired12",
+    "reason": "Fixed absolute horizon; only information eligibility changes",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:O_A"
+    ]
+  },
+  {
+    "assessment_id": "R6:acquired15",
+    "changed_upstream": [],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [
+      20,
+      22,
+      28,
+      30
+    ],
+    "kind": "information_cutoff_comparison",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": "R6:public15",
+    "reason": "Fixed absolute horizon; only information eligibility changes",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [
+      "constraint:I"
+    ],
+    "retained_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:O_A"
+    ]
+  },
+  {
+    "assessment_id": "R6:public17",
+    "changed_upstream": [],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [],
+    "kind": "information_cutoff_comparison",
+    "new_numerical_constraints": [
+      "constraint:I"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": "R6:acquired15",
+    "reason": "Fixed absolute horizon; only information eligibility changes",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:O_A"
+    ]
+  },
+  {
+    "assessment_id": "R6:acquired17",
+    "changed_upstream": [],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [],
+    "kind": "information_cutoff_comparison",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": "R6:public17",
+    "reason": "Fixed absolute horizon; only information eligibility changes",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:I",
+      "constraint:O_A"
+    ]
+  },
+  {
+    "assessment_id": "R6:processed16",
+    "changed_upstream": [],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [
+      20,
+      22,
+      28,
+      30
+    ],
+    "kind": "initial",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": "R6:acquired17",
+    "reason": "Acquired at 16 but not processed until 16.5",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [
+      "constraint:I"
+    ],
+    "retained_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:O_A"
+    ]
+  },
+  {
+    "assessment_id": "R6_RETRO:public12",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:I",
+      "constraint:O_A"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Later researcher discovery of demonstrably pre-cutoff public source",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "R6_RETRO:acquired12",
+    "changed_upstream": [],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [
+      20,
+      22,
+      28,
+      30
+    ],
+    "kind": "initial",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": "R6_RETRO:public12",
+    "reason": "Historical analyst had not acquired source",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [
+      "constraint:I"
+    ],
+    "retained_numerical_constraints": [
+      "constraint:C_A",
+      "constraint:O_A"
+    ]
+  },
+  {
+    "assessment_id": "R7:historical_v1",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:O_A",
+      "constraint:hard_C_B",
+      "constraint:hard_I",
+      "constraint:hard_O_B",
+      "constraint:unsupported_C"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Preserved synthetic legacy-v1 invalid treatment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "R7:retrospective_v2",
+    "changed_upstream": [
+      "rule:bad:v1",
+      "model:v1"
+    ],
+    "frame_comparison": "changed_model_reanalysis",
+    "increased_raw_state_ids": [
+      17
+    ],
+    "kind": "changed_model_reanalysis",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [
+      "R7:historical_v1",
+      "constraint:O_A",
+      "constraint:hard_C_B",
+      "constraint:hard_I",
+      "constraint:hard_O_B",
+      "constraint:unsupported_C",
+      "product:route:O_A:1",
+      "product:route:hard_C_B:1",
+      "product:route:hard_I:1",
+      "product:route:hard_O_B:1",
+      "product:route:unsupported_C:1",
+      "proposition:O_A",
+      "proposition:hard_C_B",
+      "proposition:hard_I",
+      "proposition:hard_O_B",
+      "proposition:unsupported_C",
+      "route:O_A:1",
+      "route:hard_C_B:1",
+      "route:hard_I:1",
+      "route:hard_O_B:1",
+      "route:unsupported_C:1"
+    ],
+    "previous_assessment_id": "R7:historical_v1",
+    "reason": "Same historical evidence; later analytical model and inference-rule correction",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [
+      "constraint:unsupported_C"
+    ],
+    "retained_numerical_constraints": [
+      "constraint:O_A",
+      "constraint:hard_C_B",
+      "constraint:hard_I",
+      "constraint:hard_O_B"
+    ]
+  },
+  {
+    "assessment_id": "R8:conflict",
+    "changed_upstream": [],
+    "frame_comparison": "initial",
+    "increased_raw_state_ids": [],
+    "kind": "initial",
+    "new_numerical_constraints": [
+      "constraint:negative",
+      "constraint:positive"
+    ],
+    "potentially_affected_descendants": [],
+    "previous_assessment_id": null,
+    "reason": "Stipulated controlled assessment",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [],
+    "retained_numerical_constraints": []
+  },
+  {
+    "assessment_id": "R8:withdraw_negative",
+    "changed_upstream": [
+      "evidence:negative"
+    ],
+    "frame_comparison": "fixed_event_replay",
+    "increased_raw_state_ids": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "kind": "conflict_resolution_replay",
+    "new_numerical_constraints": [],
+    "potentially_affected_descendants": [
+      "R8:conflict",
+      "R8:withdraw_negative",
+      "constraint:negative",
+      "product:route:negative:1",
+      "proposition:negative",
+      "route:negative:1"
+    ],
+    "previous_assessment_id": "R8:conflict",
+    "reason": "Remove one conflicting observation without selecting a winner automatically",
+    "recomputation": "full_replay_from_vacuous_initial_field",
+    "removed_numerical_constraints": [
+      "constraint:negative"
+    ],
+    "retained_numerical_constraints": [
+      "constraint:positive"
+    ]
+  }
+]

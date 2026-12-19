@@ -1,0 +1,1 @@
+Longitude measurements are propagated to midnight on each day.

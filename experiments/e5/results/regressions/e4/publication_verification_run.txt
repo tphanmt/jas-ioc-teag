@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "publication_summary_csvs": 4,
+  "figure_source_csvs": 7,
+  "scope": "Independent source-data values and completeness; rendered graphics and prose excluded"
+}

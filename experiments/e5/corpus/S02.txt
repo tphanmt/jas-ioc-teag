@@ -1,0 +1,1 @@
+MEV-1 will dock to client vehicles in geosynchronous orbit to provide attitude and orbit control of the combined vehicle stack.

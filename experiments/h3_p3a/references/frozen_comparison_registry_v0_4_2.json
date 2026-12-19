@@ -1,0 +1,108 @@
+{
+  "approval_utc": "2026-12-17T06:03:36Z",
+  "approved_primary_cutoffs": [
+    "2026-10-12T00:00:00Z",
+    "2026-10-15T00:00:00Z"
+  ],
+  "approved_primary_option": "B",
+  "approved_primary_rationale": "Investigator selected Option B (Oct 12 00:00 -> Oct 15 00:00 UTC) on the fixed 96-hour Oct 16-20 event: full pre-window bracket independent of Oct 12 dated-document recovery and CSIS eligibility; Option A (Oct 13 12:00 -> Oct 15 00:00 UTC) retained as Secondary S2.",
+  "candidate_primary_options": [
+    {
+      "cutoff_span_hours": 36,
+      "cutoffs": [
+        "2026-10-13T12:00:00Z",
+        "2026-10-15T00:00:00Z"
+      ],
+      "independent_of_CSIS_eligibility": true,
+      "lead_before_event_start_hours": [
+        60,
+        24
+      ],
+      "option": "A",
+      "provenance": "Cited in Conditional Review as v0.4.0 charter primary comparison"
+    },
+    {
+      "cutoff_span_hours": 72,
+      "cutoffs": [
+        "2026-10-12T00:00:00Z",
+        "2026-10-15T00:00:00Z"
+      ],
+      "independent_of_CSIS_eligibility": true,
+      "lead_before_event_start_hours": [
+        96,
+        24
+      ],
+      "option": "B",
+      "provenance": "Recorded in workspace h3_freeze_decision_v0_4 and v0.4.1 JSON"
+    }
+  ],
+  "fixed_primary_event": {
+    "duration_hours": 96,
+    "end": "2026-10-20T00:00:00Z",
+    "endpoint_convention": "[start,end)",
+    "id": "H3-FIXED-16-20-candidate-v1",
+    "start": "2026-10-16T00:00:00Z"
+  },
+  "primary_comparison_amendment_id": "AMD-CMP-001",
+  "restored_24h_subwindow_sensitivities": {
+    "amendment_id": "AMD-SUB-001",
+    "explicitly_retired": false,
+    "investigator_disposition": "kept_restored_conditional_separately_authorized",
+    "registry_status": "restored_conditional_separately_authorized",
+    "subwindows": [
+      {
+        "duration_hours": 24,
+        "eligible_pre_window_cutoffs": [
+          "2026-10-12T00:00:00Z",
+          "2026-10-13T12:00:00Z",
+          "2026-10-15T00:00:00Z"
+        ],
+        "end": "2026-10-17T00:00:00Z",
+        "executed": false,
+        "id": "H3-SUB24-1",
+        "start": "2026-10-16T00:00:00Z"
+      },
+      {
+        "duration_hours": 24,
+        "eligible_pre_window_cutoffs": [
+          "2026-10-12T00:00:00Z",
+          "2026-10-13T12:00:00Z",
+          "2026-10-15T00:00:00Z",
+          "2026-10-16T12:00:00Z"
+        ],
+        "end": "2026-10-18T00:00:00Z",
+        "executed": false,
+        "id": "H3-SUB24-2",
+        "start": "2026-10-17T00:00:00Z"
+      },
+      {
+        "duration_hours": 24,
+        "eligible_pre_window_cutoffs": [
+          "2026-10-12T00:00:00Z",
+          "2026-10-13T12:00:00Z",
+          "2026-10-15T00:00:00Z",
+          "2026-10-16T12:00:00Z"
+        ],
+        "end": "2026-10-19T00:00:00Z",
+        "executed": false,
+        "id": "H3-SUB24-3",
+        "start": "2026-10-18T00:00:00Z"
+      },
+      {
+        "duration_hours": 24,
+        "eligible_pre_window_cutoffs": [
+          "2026-10-12T00:00:00Z",
+          "2026-10-13T12:00:00Z",
+          "2026-10-15T00:00:00Z",
+          "2026-10-16T12:00:00Z"
+        ],
+        "end": "2026-10-20T00:00:00Z",
+        "executed": false,
+        "id": "H3-SUB24-4",
+        "start": "2026-10-19T00:00:00Z"
+      }
+    ],
+    "union_equals_validated_96h_contact_certificate": false
+  },
+  "version": "H3-frozen-design/0.4.2-final"
+}

@@ -1,0 +1,17 @@
+{
+  "UIR": null,
+  "calibration_status": "no_historical_observation_or_cross_channel_calibration_model",
+  "day_precision_policy": "For date-only records, use next day12:00UTC as conservative latest possible end of publication day over UTC offsets. Modified versions use latest displayed modification date. No event-date substitution.",
+  "evidence_access_policy": "public_dated_document_reconstruction_v1",
+  "expert_review_available": false,
+  "historical_knowledge_claim": "Reconstruction under stated document availability assumptions; not a specific historical analyst knowledge state",
+  "independent_timestamped_capture_policy": "Sensitivity only; no web-archive timestamp provenance obtained. Primary reconstruction relies on dated publisher/regulator records and remains subject to independent historical review.",
+  "negative_controls": "synthetic corruptions of the analysis; never historical observations",
+  "numerical_historical_mapping_authorized": false,
+  "precision": null,
+  "randomness": "none",
+  "recall": null,
+  "review_status": "pending_independent_human_domain_adjudication",
+  "semantic_reference_available": false,
+  "version": "E5-1.0.0"
+}

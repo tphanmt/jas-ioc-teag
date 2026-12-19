@@ -1,0 +1,19 @@
+{
+  "original": {
+    "returncode": 0,
+    "status": "passed",
+    "discrepancy_count": 0
+  },
+  "corrected": {
+    "returncode": 1,
+    "status": "failed",
+    "discrepancy_count": 216
+  },
+  "reported_scaling_counterexample": {
+    "factor": "3e-323",
+    "original_width": 0.19999999999999996,
+    "unchecked_scaled_width": 0.16666666666666663,
+    "positive_support_preserved": true,
+    "corrected_action": "reject normalized-shape distortion"
+  }
+}

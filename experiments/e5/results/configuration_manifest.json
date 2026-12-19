@@ -1,0 +1,1342 @@
+[
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_planning__integrated",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_planning",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_planning__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_planning__physical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_planning",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_planning__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "physical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_planning__contextual_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_planning",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_planning__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "contextual_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_planning__logical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_planning",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_planning__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "logical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H1_planning__flat",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_planning",
+    "event_model": "flat",
+    "family_id": null,
+    "reference_id": "H1_planning__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H1_planning__label",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_planning",
+    "event_model": "label",
+    "family_id": null,
+    "reference_id": "H1_planning__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_postlaunch__integrated",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_postlaunch",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_postlaunch__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_postlaunch__physical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_postlaunch",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_postlaunch__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "physical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_postlaunch__contextual_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_postlaunch",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_postlaunch__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "contextual_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_postlaunch__logical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_postlaunch",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_postlaunch__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "logical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H1_postlaunch__flat",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_postlaunch",
+    "event_model": "flat",
+    "family_id": null,
+    "reference_id": "H1_postlaunch__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H1_postlaunch__label",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_postlaunch",
+    "event_model": "label",
+    "family_id": null,
+    "reference_id": "H1_postlaunch__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_near__integrated",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_near__physical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "physical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_near__contextual_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "contextual_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_near__logical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "logical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H1_near__flat",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "flat",
+    "family_id": null,
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H1_near__label",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "label",
+    "family_id": null,
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_postdock__integrated",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_postdock",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_postdock__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_postdock__physical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_postdock",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_postdock__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "physical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_postdock__contextual_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_postdock",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_postdock__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "contextual_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_postdock__logical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_postdock",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_postdock__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "logical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H1_postdock__flat",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_postdock",
+    "event_model": "flat",
+    "family_id": null,
+    "reference_id": "H1_postdock__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H1_postdock__label",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_postdock",
+    "event_model": "label",
+    "family_id": null,
+    "reference_id": "H1_postdock__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_april__integrated",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_april",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_april__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_april__physical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_april",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_april__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "physical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_april__contextual_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_april",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_april__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "contextual_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_april__logical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_april",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H1_april__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "logical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H1_april__flat",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_april",
+    "event_model": "flat",
+    "family_id": null,
+    "reference_id": "H1_april__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H1",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H1_april__label",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_april",
+    "event_model": "label",
+    "family_id": null,
+    "reference_id": "H1_april__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_2017__integrated",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_2017",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_2017__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_2017__physical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_2017",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_2017__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "physical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_2017__contextual_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_2017",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_2017__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "contextual_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_2017__logical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_2017",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_2017__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "logical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H2_2017__flat",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_2017",
+    "event_model": "flat",
+    "family_id": null,
+    "reference_id": "H2_2017__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H2_2017__label",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_2017",
+    "event_model": "label",
+    "family_id": null,
+    "reference_id": "H2_2017__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_pre__integrated",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_pre",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_pre__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_pre__physical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_pre",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_pre__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "physical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_pre__contextual_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_pre",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_pre__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "contextual_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_pre__logical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_pre",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_pre__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "logical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H2_pre__flat",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_pre",
+    "event_model": "flat",
+    "family_id": null,
+    "reference_id": "H2_pre__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H2_pre__label",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_pre",
+    "event_model": "label",
+    "family_id": null,
+    "reference_id": "H2_pre__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_post__integrated",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_post__physical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "physical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_post__contextual_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "contextual_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_post__logical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "logical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H2_post__flat",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "flat",
+    "family_id": null,
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H2_post__label",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "label",
+    "family_id": null,
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_later__integrated",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_later",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_later__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_later__physical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_later",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_later__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "physical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_later__contextual_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_later",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_later__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "contextual_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_later__logical_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_later",
+    "event_model": "joint",
+    "family_id": null,
+    "reference_id": "H2_later__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "logical_only"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H2_later__flat",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_later",
+    "event_model": "flat",
+    "family_id": null,
+    "reference_id": "H2_later__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Primary declared dated-document policy; no new scientific mapping",
+    "case_id": "H2",
+    "comparison_class": "A",
+    "conditions": {},
+    "configuration_id": "H2_later__label",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_later",
+    "event_model": "label",
+    "family_id": null,
+    "reference_id": "H2_later__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "baseline",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Explicit alternative analytical condition, not established historical truth or new evidence",
+    "case_id": "H1",
+    "comparison_class": "C",
+    "conditions": {},
+    "configuration_id": "H1_near__strict_archive",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "joint",
+    "family_id": "H1_near_interpretation_models",
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": true,
+    "variant": "strict_archive",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Explicit alternative analytical condition, not established historical truth or new evidence",
+    "case_id": "H1",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H1_near__remove_root",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "joint",
+    "family_id": "H1_near_interpretation_models",
+    "reference_id": "H1_near__integrated",
+    "remove_root": "root:ILSlaunch",
+    "strict_archive": false,
+    "variant": "remove_root",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "No-op control: the integrated baseline already retains source assertions without semantic transfer; no distinct interpretation or new evidence is introduced",
+    "case_id": "H1",
+    "comparison_class": "C",
+    "conditions": {},
+    "configuration_id": "H1_near__assertions_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "joint",
+    "family_id": "H1_near_interpretation_models",
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "assertions_only",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Explicit alternative analytical condition, not established historical truth or new evidence",
+    "case_id": "H1",
+    "comparison_class": "C",
+    "conditions": {
+      "actor_link": true
+    },
+    "configuration_id": "H1_near__actor_link_conditional",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "joint",
+    "family_id": "H1_near_interpretation_models",
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "actor_link_conditional",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Explicit alternative analytical condition, not established historical truth or new evidence",
+    "case_id": "H1",
+    "comparison_class": "C",
+    "conditions": {
+      "K_A": true
+    },
+    "configuration_id": "H1_near__witness_A_possible_conditional",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "joint",
+    "family_id": "H1_near_interpretation_models",
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "witness_A_possible_conditional",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Explicit alternative analytical condition, not established historical truth or new evidence",
+    "case_id": "H1",
+    "comparison_class": "C",
+    "conditions": {
+      "K_A": false
+    },
+    "configuration_id": "H1_near__witness_A_absent_conditional",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "joint",
+    "family_id": "H1_near_interpretation_models",
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "witness_A_absent_conditional",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Explicit alternative analytical condition, not established historical truth or new evidence",
+    "case_id": "H1",
+    "comparison_class": "C",
+    "conditions": {},
+    "configuration_id": "H1_near__A_catalog_only",
+    "coverage": [
+      "A"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "joint",
+    "family_id": "H1_near_interpretation_models",
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "A_catalog_only",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "No-op control: the integrated baseline already retains source assertions without semantic transfer; no distinct interpretation or new evidence is introduced",
+    "case_id": "H1",
+    "comparison_class": "C",
+    "conditions": {},
+    "configuration_id": "H1_near__no_semantic_transfer",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H1_near",
+    "event_model": "joint",
+    "family_id": "H1_near_interpretation_models",
+    "reference_id": "H1_near__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "no_semantic_transfer",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Explicit alternative analytical condition, not established historical truth or new evidence",
+    "case_id": "H2",
+    "comparison_class": "C",
+    "conditions": {},
+    "configuration_id": "H2_post__strict_archive",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "joint",
+    "family_id": "H2_post_interpretation_models",
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": true,
+    "variant": "strict_archive",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Explicit alternative analytical condition, not established historical truth or new evidence",
+    "case_id": "H2",
+    "comparison_class": "B",
+    "conditions": {},
+    "configuration_id": "H2_post__remove_root",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "joint",
+    "family_id": "H2_post_interpretation_models",
+    "reference_id": "H2_post__integrated",
+    "remove_root": "root:ParlySpeech20180907",
+    "strict_archive": false,
+    "variant": "remove_root",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "No-op control: the integrated baseline already retains source assertions without semantic transfer; no distinct interpretation or new evidence is introduced",
+    "case_id": "H2",
+    "comparison_class": "C",
+    "conditions": {},
+    "configuration_id": "H2_post__assertions_only",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "joint",
+    "family_id": "H2_post_interpretation_models",
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "assertions_only",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Explicit alternative analytical condition, not established historical truth or new evidence",
+    "case_id": "H2",
+    "comparison_class": "C",
+    "conditions": {
+      "actor_link": true
+    },
+    "configuration_id": "H2_post__actor_link_conditional",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "joint",
+    "family_id": "H2_post_interpretation_models",
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "actor_link_conditional",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Explicit alternative analytical condition, not established historical truth or new evidence",
+    "case_id": "H2",
+    "comparison_class": "C",
+    "conditions": {
+      "K_A": true
+    },
+    "configuration_id": "H2_post__witness_A_possible_conditional",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "joint",
+    "family_id": "H2_post_interpretation_models",
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "witness_A_possible_conditional",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Explicit alternative analytical condition, not established historical truth or new evidence",
+    "case_id": "H2",
+    "comparison_class": "C",
+    "conditions": {
+      "K_A": false
+    },
+    "configuration_id": "H2_post__witness_A_absent_conditional",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "joint",
+    "family_id": "H2_post_interpretation_models",
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "witness_A_absent_conditional",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "Explicit alternative analytical condition, not established historical truth or new evidence",
+    "case_id": "H2",
+    "comparison_class": "C",
+    "conditions": {},
+    "configuration_id": "H2_post__A_catalog_only",
+    "coverage": [
+      "A"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "joint",
+    "family_id": "H2_post_interpretation_models",
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "A_catalog_only",
+    "view": "integrated"
+  },
+  {
+    "assumption_note": "No-op control: the integrated baseline already retains source assertions without semantic transfer; no distinct interpretation or new evidence is introduced",
+    "case_id": "H2",
+    "comparison_class": "C",
+    "conditions": {},
+    "configuration_id": "H2_post__no_semantic_transfer",
+    "coverage": [
+      "A",
+      "B"
+    ],
+    "cutoff_id": "H2_post",
+    "event_model": "joint",
+    "family_id": "H2_post_interpretation_models",
+    "reference_id": "H2_post__integrated",
+    "remove_root": null,
+    "strict_archive": false,
+    "variant": "no_semantic_transfer",
+    "view": "integrated"
+  }
+]

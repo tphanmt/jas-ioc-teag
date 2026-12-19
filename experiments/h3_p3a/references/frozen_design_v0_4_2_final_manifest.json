@@ -1,0 +1,26 @@
+{
+  "approved_primary_option": "B",
+  "approved_utc": "2026-12-17T06:03:36Z",
+  "base_protocol_v0_4_1_sha256": "392fe5482e5a19c4b692f105d9df23ef912c2a7e9dd34ba229e450895e324d20",
+  "effective_freeze_status": "FROZEN_EXPERIMENTAL_DESIGN_ACTIVE",
+  "effective_freeze_status_sha256": "97f42207b405b524fc4f5ce62fc0919f24ea5c12a9bd68604bd3b9716edece6f",
+  "files": {
+    "FINAL_FREEZE_RECORD.md": "951f870d1614faa1e8409e221671c71d3273795e7d6c8f529e33c9c154de7507",
+    "README.md": "03bfb6c18b7c489e390cfaaf3add8ba61e9a3c50f4f36f7218e89ab23fe5c842",
+    "audit/verification.json": "68fbbc7e7cdb18d4268384b15ddc3f6456131c7cf9b7f1bba97a8881d0f181f7",
+    "authority/Conditional_Review_v0_4_1.txt": "fb92364fe5bdd94afc4810d52cac6815163d2698a09e04a45b2a7674923de84b",
+    "protocol/base_FINAL_PROTOCOL_v0_4_1.md": "eab966cef40558ffb6b952016346a88c9dee69abc982609cb5f1c9def661bee6",
+    "protocol/base_freeze_protocol_v0_4_1.json": "392fe5482e5a19c4b692f105d9df23ef912c2a7e9dd34ba229e450895e324d20",
+    "records/CSIS_eligibility_facets.json": "283a5997038eb828dc114a54b88a831324b305c8522c6547e42eb3b213ef505c",
+    "records/approval_provenance_and_amendments.json": "c68e8177befd034ff71c9ad61175ce2a6bf890280859b0c1a16c0d5653210d15",
+    "records/approved_comparisons_and_24h_sensitivities.json": "ebdffdaca8c8ace0d20fe76f6da14eff4efdd05cdb28312d4cc410413c06f67a",
+    "records/approved_governance_deviation_DEV-GOV-001.json": "d85c0440fde1fd3026e1949e60c722cc37bb10134ea07acc315404090f5bad48",
+    "records/effective_freeze_status.json": "97f42207b405b524fc4f5ce62fc0919f24ea5c12a9bd68604bd3b9716edece6f",
+    "references/unchanged_access_ledger.json": "ec8631efcab4d3a92f1d69356acbb1eac51684dac0bde150394e05ad92abc615",
+    "seal_v0_4_2_final.py": "5e2538d9b6c99631d9113216bce622f0d09659935c1618331fa783a2a57a7e73"
+  },
+  "freeze_id": "H3-frozen-design/0.4.2-final",
+  "governance_deviation": "DEV-GOV-001_approved_non_independent",
+  "scientific_inference_authorized": false,
+  "subwindows_24h_disposition": "kept_restored_conditional_separately_authorized"
+}

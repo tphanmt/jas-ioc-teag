@@ -1,0 +1,270 @@
+[
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Licensing is not proof of target consent, execution or actual exclusive purpose"
+    ],
+    "proposed_qualification_id": "q:P01",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P01",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P01"
+    ],
+    "source_location": "p.1 SAT-AMD-20190207-00008; p.2 SAT-MOD-20190207-00009; retrieved lines24-46"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Flight status and current contact window not independently reconstructed"
+    ],
+    "proposed_qualification_id": "q:P02",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P02",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P02"
+    ],
+    "source_location": "paragraphs starting BAIKONUR and MEV-1 will deliver; retrieved lines32-38"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Plan may coexist with other objectives",
+      "No harmful-effect technical model"
+    ],
+    "proposed_qualification_id": "q:P03",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P03",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P03"
+    ],
+    "source_location": "paragraphs starting BAIKONUR and MEV-1 will deliver; retrieved lines32-38"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Installed/operational configuration and target force/torque response unresolved"
+    ],
+    "proposed_qualification_id": "q:P04",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P04",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P04"
+    ],
+    "source_location": "sensor paragraph, retrieved lines74-76"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Issuer statement on SEC archive is not independent technical validation"
+    ],
+    "proposed_qualification_id": "q:P05",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P05",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P05"
+    ],
+    "source_location": "Business Highlights / Satellite Fleet; search exact phrase anticipated to occur"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Dependent operator reporting",
+      "Does not establish earlier analyst knowledge or future contact Opportunity"
+    ],
+    "proposed_qualification_id": "q:P06",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P06",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P06"
+    ],
+    "source_location": "paragraphs1 and docking-system paragraph; retrieved lines38,46"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "No validated deliberately degrading control input or target effect envelope"
+    ],
+    "proposed_qualification_id": "q:P07",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P07",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P07"
+    ],
+    "source_location": "paragraphs1 and docking-system paragraph; retrieved lines38,46"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Operator-dependent account; exact original version inaccessible"
+    ],
+    "proposed_qualification_id": "q:P08",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P08",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P08"
+    ],
+    "source_location": "dated news entry Intelsat901; retrieved line14"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Archive online availability not established; no full video-content adjudication"
+    ],
+    "proposed_qualification_id": "q:P09",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P09",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P09"
+    ],
+    "source_location": "Résumé; production date; identification; retrieved lines230-235,271-291"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Underlying conduct not independently established",
+      "Mechanism differs from harmful mechanical contact",
+      "Speech copy is not independent tracking evidence"
+    ],
+    "proposed_qualification_id": "q:P10",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P10",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P10"
+    ],
+    "source_location": "AFP byline and quotation paragraph; retrieved lines258-267"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Shared speech root with AFP and CNES",
+      "No contact-specific purpose or technical proof"
+    ],
+    "proposed_qualification_id": "q:P11",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P11",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P11"
+    ],
+    "source_location": "lede; retrieved lines123-133"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Not raw elements with creation dates",
+      "Uncertain burn timing",
+      "Does not establish either contact possibility or global impossibility"
+    ],
+    "proposed_qualification_id": "q:P12",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P12",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P12"
+    ],
+    "source_location": "analysis concluding paragraph and neighboring-satellite discussion; retrieved lines12,19"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Not proof of actual collection target or purpose"
+    ],
+    "proposed_qualification_id": "q:P13",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P13",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P13"
+    ],
+    "source_location": "analysis concluding paragraph and neighboring-satellite discussion; retrieved lines12,19"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Public availability before docking not established",
+      "Raw frames/line-of-sight distance and contact model unavailable",
+      "Reported angular geometry is not a prospective reachability certificate"
+    ],
+    "proposed_qualification_id": "q:P14",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P14",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P14"
+    ],
+    "source_location": "Summary; Section2/Table1; retrieved lines73-99,247-259"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Not contemporaneous2017 public evidence",
+      "Same upstream catalog may underlie other accounts",
+      "No full3D contact validation"
+    ],
+    "proposed_qualification_id": "q:P15",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P15",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P15"
+    ],
+    "source_location": "Methodology; retrieved lines125-130"
+  },
+  {
+    "independent_decision": null,
+    "independent_reviewer_id": null,
+    "objections": [
+      "Same operator root asP06",
+      "No historical version availability proof"
+    ],
+    "proposed_qualification_id": "q:P16",
+    "proposed_substantiation": "Q",
+    "proposition_id": "P16",
+    "protocol": "ADJUDICATION_PROTOCOL.md",
+    "review_status": "pending",
+    "source_evidence_ids": [
+      "e:P16"
+    ],
+    "source_location": "Mission Extension Vehicle Services; retrieved line77"
+  }
+]

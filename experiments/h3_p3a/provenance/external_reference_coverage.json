@@ -1,0 +1,52 @@
+{
+  "numpy_version": "2.5.5",
+  "out_file": "tcppver.out",
+  "out_sha256": "687bf28dbe52df86e8e60ab5cb4a08d1aa3dbcaf4e63b1f7ab95f044fbe3833b",
+  "satellites": {
+    "00005": {
+      "max_pos_err_km": 6.819206706052019e-09,
+      "max_vel_err_km_s": 7.70480217497559e-10,
+      "points_verified": 13,
+      "sgp4_errors": 0,
+      "t_min_range": [
+        0.0,
+        4320.0
+      ]
+    },
+    "06251": {
+      "max_pos_err_km": 7.2664658657912765e-09,
+      "max_vel_err_km_s": 6.893818744163532e-10,
+      "points_verified": 25,
+      "sgp4_errors": 0,
+      "t_min_range": [
+        0.0,
+        2880.0
+      ]
+    },
+    "28057": {
+      "max_pos_err_km": 6.7684750646472335e-09,
+      "max_vel_err_km_s": 6.89396734780158e-10,
+      "points_verified": 25,
+      "sgp4_errors": 0,
+      "t_min_range": [
+        0.0,
+        2880.0
+      ]
+    },
+    "33333": {
+      "max_pos_err_km": 7.087980619934126e-09,
+      "max_vel_err_km_s": 6.641022089634431e-10,
+      "points_verified": 5,
+      "sgp4_errors": 0,
+      "t_min_range": [
+        0.0,
+        20.0
+      ]
+    }
+  },
+  "sgp4_version": "2.27",
+  "tle_file": "SGP4-VER.TLE",
+  "tle_sha256": "d246d1d9d768ace445a38a965713fa9ba52d80fd8a41a0502ff83d7acffe2881",
+  "total_points_required": 68,
+  "total_points_verified": 68
+}

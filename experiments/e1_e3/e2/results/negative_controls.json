@@ -1,0 +1,13 @@
+{
+  "forward": [
+    0.8,
+    0.0,
+    0.8
+  ],
+  "reverse": [
+    1.0,
+    0.375,
+    0.625
+  ],
+  "warning": "Intentionally incorrect normalization; not production inference"
+}

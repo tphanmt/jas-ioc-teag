@@ -1,0 +1,125 @@
+case_id,assessment_id,constraint_id,status,numerical,target,roots,active_roots,authorization_reason
+P1,P1:duplicates,constraint:O,authorized,True,proposition:O,root:O,root:O,Stipulated synthetic inference authorization
+P2,P2:repeated_reporting,constraint:O,authorized,True,proposition:O,root:announcement,root:announcement,Stipulated synthetic inference authorization
+P3,P3:two_origins,constraint:observation_one,authorized,True,proposition:observation_one,root:observation_one,root:observation_one,Stipulated synthetic inference authorization
+P3,P3:two_origins,constraint:observation_two,authorized,True,proposition:observation_two,root:observation_two,root:observation_two,Stipulated synthetic inference authorization
+P4,P4:qualified,constraint:O,authorized,True,proposition:O,root:maneuver,root:maneuver,Stipulated synthetic inference authorization
+P4,P4:qualified,constraint:limited_C,authorized,False,proposition:limited_C,root:maneuver,root:maneuver,Demonstrated maneuver function only; does not establish complete C_A
+P5,P5:shared_solution,constraint:O_one,authorized,True,proposition:O_one,root:O_one | root:O_two,root:O_one | root:O_two,Stipulated synthetic inference authorization
+P5,P5:shared_solution,constraint:O_two,authorized,True,proposition:O_two,root:O_one | root:O_two,root:O_one | root:O_two,Stipulated synthetic inference authorization
+P6,P6:unresolved,constraint:report1,withheld,False,proposition:report1,root:report1 | root:report2,,Unresolved joint qualification
+P6,P6:unresolved,constraint:report2,withheld,False,proposition:report2,root:report1 | root:report2,,Unresolved joint qualification
+D7,D7:unresolved,constraint:report1,withheld,False,proposition:report1,root:report1 | root:report2,,Unresolved joint qualification
+D7,D7:unresolved,constraint:report2,withheld,False,proposition:report2,root:report1 | root:report2,,Unresolved joint qualification
+ASSERT,ASSERT:assertion_semantics,constraint:declared_cooperation,authorized,False,proposition:declared_cooperation,root:statement,root:statement,Authenticated declaration exists; completeness and truth not established
+ASSERT,ASSERT:assertion_semantics,constraint:actual_nonharmful_intent,withheld,False,proposition:actual_nonharmful_intent,root:statement,,"Declaration does not establish truthful, complete or exclusive actual purpose"
+D1,D1:first,constraint:O,authorized,True,proposition:O,root:O,root:O,Stipulated synthetic inference authorization
+D1,D1:repeated,constraint:O,authorized,True,proposition:O,root:O,root:O,Stipulated synthetic inference authorization
+D2,D2:repeated,constraint:O,authorized,True,proposition:O,root:announcement,root:announcement,Stipulated synthetic inference authorization
+D3,D3:one,constraint:O1,authorized,True,proposition:O1,root:O1,root:O1,Stipulated synthetic inference authorization
+D3,D3:one,constraint:O2,inactive,False,proposition:O2,root:O2,,Stipulated synthetic inference authorization
+D3,D3:both,constraint:O1,authorized,True,proposition:O1,root:O1,root:O1,Stipulated synthetic inference authorization
+D3,D3:both,constraint:O2,authorized,True,proposition:O2,root:O2,root:O2,Stipulated synthetic inference authorization
+D4,D4:qualified,constraint:O,authorized,True,proposition:O,root:maneuver,root:maneuver,Stipulated synthetic inference authorization
+D4,D4:qualified,constraint:limited_C,authorized,False,proposition:limited_C,root:maneuver,root:maneuver,Demonstrated maneuver function only; does not establish complete C_A
+D5,D5:initial,constraint:hard_I,authorized,True,proposition:hard_I,root:premise_I,root:premise_I,Stipulated synthetic inference authorization
+D5,D5:initial,constraint:hard_O_B,authorized,True,proposition:hard_O_B,root:premise_O_B,root:premise_O_B,Stipulated synthetic inference authorization
+D5,D5:initial,constraint:hard_C_B,authorized,True,proposition:hard_C_B,root:premise_C_B,root:premise_C_B,Stipulated synthetic inference authorization
+D5,D5:initial,constraint:O_A,inactive,False,proposition:O_A,root:O_A,,Stipulated synthetic inference authorization
+D5,D5:initial,constraint:unsupported_C,withheld,False,proposition:unsupported_C,root:O_A,,Physical access alone does not establish contact-effect Capability
+D5,D5:authorized_only,constraint:hard_I,authorized,True,proposition:hard_I,root:premise_I,root:premise_I,Stipulated synthetic inference authorization
+D5,D5:authorized_only,constraint:hard_O_B,authorized,True,proposition:hard_O_B,root:premise_O_B,root:premise_O_B,Stipulated synthetic inference authorization
+D5,D5:authorized_only,constraint:hard_C_B,authorized,True,proposition:hard_C_B,root:premise_C_B,root:premise_C_B,Stipulated synthetic inference authorization
+D5,D5:authorized_only,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+D5,D5:authorized_only,constraint:unsupported_C,withheld,False,proposition:unsupported_C,root:O_A,,Physical access alone does not establish contact-effect Capability
+D5,D5:invalid_capability,constraint:hard_I,authorized,True,proposition:hard_I,root:premise_I,root:premise_I,Stipulated synthetic inference authorization
+D5,D5:invalid_capability,constraint:hard_O_B,authorized,True,proposition:hard_O_B,root:premise_O_B,root:premise_O_B,Stipulated synthetic inference authorization
+D5,D5:invalid_capability,constraint:hard_C_B,authorized,True,proposition:hard_C_B,root:premise_C_B,root:premise_C_B,Stipulated synthetic inference authorization
+D5,D5:invalid_capability,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+D5,D5:invalid_capability,constraint:unsupported_C,negative_control_forced,True,proposition:unsupported_C,root:O_A,root:O_A,Physical access alone does not establish contact-effect Capability
+D6,D6:conflict,constraint:positive,authorized,True,proposition:positive,root:positive,root:positive,Stipulated synthetic inference authorization
+D6,D6:conflict,constraint:negative,authorized,True,proposition:negative,root:negative,root:negative,Stipulated synthetic inference authorization
+D8,D8:joint_relation,constraint:joint,authorized,True,proposition:joint,root:joint,root:joint,Stipulated synthetic inference authorization
+R1,R1:original,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R1,R1:original,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R1,R1:original,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R1,R1:withdraw_C,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R1,R1:withdraw_C,constraint:C_A,inactive,False,proposition:C_A,root:C_A,,Stipulated synthetic inference authorization
+R1,R1:withdraw_C,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R2,R2:original,constraint:O,authorized,True,proposition:O,root:shared,root:shared,Stipulated synthetic inference authorization
+R2,R2:original,constraint:C,authorized,True,proposition:C,root:shared,root:shared,Stipulated synthetic inference authorization
+R2,R2:original,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R2,R2:withdraw_shared,constraint:O,inactive,False,proposition:O,root:shared,,Stipulated synthetic inference authorization
+R2,R2:withdraw_shared,constraint:C,inactive,False,proposition:C,root:shared,,Stipulated synthetic inference authorization
+R2,R2:withdraw_shared,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R2_ALT,R2_ALT:original,constraint:O,authorized,True,proposition:O,root:O_alternative | root:shared,root:O_alternative | root:shared,Stipulated synthetic inference authorization
+R2_ALT,R2_ALT:original,constraint:C,authorized,True,proposition:C,root:shared,root:shared,Stipulated synthetic inference authorization
+R2_ALT,R2_ALT:original,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R2_ALT,R2_ALT:withdraw_shared,constraint:O,authorized,True,proposition:O,root:O_alternative | root:shared,root:O_alternative,Stipulated synthetic inference authorization
+R2_ALT,R2_ALT:withdraw_shared,constraint:C,inactive,False,proposition:C,root:shared,,Stipulated synthetic inference authorization
+R2_ALT,R2_ALT:withdraw_shared,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R3,R3:original,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R3,R3:original,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R3,R3:original,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R3,R3:original,constraint:I_corrected,inactive,False,proposition:I_corrected,root:I_correction,,Stipulated synthetic inference authorization
+R3,R3:corrected,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R3,R3:corrected,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R3,R3:corrected,constraint:I,superseded,False,proposition:I,root:I,,Stipulated synthetic inference authorization
+R3,R3:corrected,constraint:I_corrected,authorized,True,proposition:I_corrected,root:I_correction,root:I_correction,Stipulated synthetic inference authorization
+R3,R3:invalid_concurrent,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R3,R3:invalid_concurrent,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R3,R3:invalid_concurrent,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R3,R3:invalid_concurrent,constraint:I_corrected,authorized,True,proposition:I_corrected,root:I_correction,root:I_correction,Stipulated synthetic inference authorization
+R4,R4:hard_restriction,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R4,R4:withdrawn,constraint:I,inactive,False,proposition:I,root:I,,Stipulated synthetic inference authorization
+R5,R5:invalid_rule,constraint:hard_I,authorized,True,proposition:hard_I,root:premise_I,root:premise_I,Stipulated synthetic inference authorization
+R5,R5:invalid_rule,constraint:hard_O_B,authorized,True,proposition:hard_O_B,root:premise_O_B,root:premise_O_B,Stipulated synthetic inference authorization
+R5,R5:invalid_rule,constraint:hard_C_B,authorized,True,proposition:hard_C_B,root:premise_C_B,root:premise_C_B,Stipulated synthetic inference authorization
+R5,R5:invalid_rule,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R5,R5:invalid_rule,constraint:unsupported_C,negative_control_forced,True,proposition:unsupported_C,root:O_A,root:O_A,Physical access alone does not establish contact-effect Capability
+R5,R5:rule_revoked,constraint:hard_I,authorized,True,proposition:hard_I,root:premise_I,root:premise_I,Stipulated synthetic inference authorization
+R5,R5:rule_revoked,constraint:hard_O_B,authorized,True,proposition:hard_O_B,root:premise_O_B,root:premise_O_B,Stipulated synthetic inference authorization
+R5,R5:rule_revoked,constraint:hard_C_B,authorized,True,proposition:hard_C_B,root:premise_C_B,root:premise_C_B,Stipulated synthetic inference authorization
+R5,R5:rule_revoked,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R5,R5:rule_revoked,constraint:unsupported_C,revoked,False,proposition:unsupported_C,root:O_A,,Physical access alone does not establish contact-effect Capability
+R6,R6:public12,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R6,R6:public12,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R6,R6:public12,constraint:I,inactive,False,proposition:I,root:I,,Stipulated synthetic inference authorization
+R6,R6:acquired12,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R6,R6:acquired12,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R6,R6:acquired12,constraint:I,inactive,False,proposition:I,root:I,,Stipulated synthetic inference authorization
+R6,R6:public15,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R6,R6:public15,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R6,R6:public15,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R6,R6:acquired15,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R6,R6:acquired15,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R6,R6:acquired15,constraint:I,inactive,False,proposition:I,root:I,,Stipulated synthetic inference authorization
+R6,R6:public17,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R6,R6:public17,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R6,R6:public17,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R6,R6:acquired17,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R6,R6:acquired17,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R6,R6:acquired17,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R6,R6:processed16,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R6,R6:processed16,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R6,R6:processed16,constraint:I,inactive,False,proposition:I,root:I,,Stipulated synthetic inference authorization
+R6_RETRO,R6_RETRO:public12,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R6_RETRO,R6_RETRO:public12,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R6_RETRO,R6_RETRO:public12,constraint:I,authorized,True,proposition:I,root:I,root:I,Stipulated synthetic inference authorization
+R6_RETRO,R6_RETRO:acquired12,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R6_RETRO,R6_RETRO:acquired12,constraint:C_A,authorized,True,proposition:C_A,root:C_A,root:C_A,Stipulated synthetic inference authorization
+R6_RETRO,R6_RETRO:acquired12,constraint:I,inactive,False,proposition:I,root:I,,Stipulated synthetic inference authorization
+R7,R7:historical_v1,constraint:hard_I,authorized,True,proposition:hard_I,root:premise_I,root:premise_I,Stipulated synthetic inference authorization
+R7,R7:historical_v1,constraint:hard_O_B,authorized,True,proposition:hard_O_B,root:premise_O_B,root:premise_O_B,Stipulated synthetic inference authorization
+R7,R7:historical_v1,constraint:hard_C_B,authorized,True,proposition:hard_C_B,root:premise_C_B,root:premise_C_B,Stipulated synthetic inference authorization
+R7,R7:historical_v1,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R7,R7:historical_v1,constraint:unsupported_C,negative_control_forced,True,proposition:unsupported_C,root:O_A,root:O_A,Physical access alone does not establish contact-effect Capability
+R7,R7:retrospective_v2,constraint:hard_I,authorized,True,proposition:hard_I,root:premise_I,root:premise_I,Stipulated synthetic inference authorization
+R7,R7:retrospective_v2,constraint:hard_O_B,authorized,True,proposition:hard_O_B,root:premise_O_B,root:premise_O_B,Stipulated synthetic inference authorization
+R7,R7:retrospective_v2,constraint:hard_C_B,authorized,True,proposition:hard_C_B,root:premise_C_B,root:premise_C_B,Stipulated synthetic inference authorization
+R7,R7:retrospective_v2,constraint:O_A,authorized,True,proposition:O_A,root:O_A,root:O_A,Stipulated synthetic inference authorization
+R7,R7:retrospective_v2,constraint:unsupported_C,withheld,False,proposition:unsupported_C,root:O_A,,Physical access alone does not establish contact-effect Capability
+R8,R8:conflict,constraint:positive,authorized,True,proposition:positive,root:positive,root:positive,Stipulated synthetic inference authorization
+R8,R8:conflict,constraint:negative,authorized,True,proposition:negative,root:negative,root:negative,Stipulated synthetic inference authorization
+R8,R8:withdraw_negative,constraint:positive,authorized,True,proposition:positive,root:positive,root:positive,Stipulated synthetic inference authorization
+R8,R8:withdraw_negative,constraint:negative,inactive,False,proposition:negative,root:negative,,Stipulated synthetic inference authorization

@@ -1,0 +1,580 @@
+[
+  {
+    "activity_status": "asserted_or_described",
+    "actor": "FCC / Space Logistics / Intelsat",
+    "alternatives": [
+      "Licensing is not proof of target consent, execution or actual exclusive purpose"
+    ],
+    "calibration_model": null,
+    "case_id": "H1",
+    "codebook_rule_ids": [
+      "E3-R2"
+    ],
+    "codebook_subtypes": [
+      "E3.2"
+    ],
+    "event_time": "2019-06-20",
+    "evidence_ids": [
+      "e:P01"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "FCC notice reports conditional operational authority; not a demonstration of future feasibility.",
+    "mechanism_scope": "regulatory_scope_not_actual_contact_intent",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "GrantedConditionalAuthorization",
+    "proposition_id": "P01",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "source_assertion",
+    "source_location": "p.1 SAT-AMD-20190207-00008; p.2 SAT-MOD-20190207-00009; retrieved lines24-46",
+    "substantiation": "Q",
+    "target": "Intelsat901"
+  },
+  {
+    "activity_status": "reported_completed",
+    "actor": "ILS / Space Logistics",
+    "alternatives": [
+      "Flight status and current contact window not independently reconstructed"
+    ],
+    "calibration_model": null,
+    "case_id": "H1",
+    "codebook_rule_ids": [
+      "E2-R1"
+    ],
+    "codebook_subtypes": [
+      "E1.1",
+      "E2.1"
+    ],
+    "event_time": "2019-10-09/10",
+    "evidence_ids": [
+      "e:P02"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "Launch provider reports MEV-1 launch/insertion; no contact-feasibility claim.",
+    "mechanism_scope": "launch_not_contact",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "ProviderReportsLaunch",
+    "proposition_id": "P02",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "reported_activity",
+    "source_location": "paragraphs starting BAIKONUR and MEV-1 will deliver; retrieved lines32-38",
+    "substantiation": "Q",
+    "target": "MEV-1"
+  },
+  {
+    "activity_status": "planned",
+    "actor": "Space Logistics",
+    "alternatives": [
+      "Plan may coexist with other objectives",
+      "No harmful-effect technical model"
+    ],
+    "calibration_model": null,
+    "case_id": "H1",
+    "codebook_rule_ids": [
+      "E3-R3",
+      "E3-R5",
+      "E4-R8"
+    ],
+    "codebook_subtypes": [
+      "E3.1",
+      "E3.5",
+      "E4.2"
+    ],
+    "event_time": "future relative to2019-10-09",
+    "evidence_ids": [
+      "e:P03"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "Future docking and attitude/orbit-control service described; not performed docking or proof of harmless exclusivity.",
+    "mechanism_scope": "cooperative_servicing",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "DeclaredServicingAndDockingPlan",
+    "proposition_id": "P03",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "planned_activity",
+    "source_location": "paragraphs starting BAIKONUR and MEV-1 will deliver; retrieved lines32-38",
+    "substantiation": "Q",
+    "target": "Intelsat901"
+  },
+  {
+    "activity_status": "asserted_or_described",
+    "actor": "Jena-Optronik / Northrop",
+    "alternatives": [
+      "Installed/operational configuration and target force/torque response unresolved"
+    ],
+    "calibration_model": null,
+    "case_id": "H1",
+    "codebook_rule_ids": [
+      "E4-R6",
+      "E4-R7"
+    ],
+    "codebook_subtypes": [
+      "E4.3",
+      "E4.8"
+    ],
+    "event_time": "2019 mission description",
+    "evidence_ids": [
+      "e:P04"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "Manufacturer describes navigation/docking sensor functions, not harmful-contact performance against target.",
+    "mechanism_scope": "navigation_component",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "ManufacturerReportsDockingSensors",
+    "proposition_id": "P04",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "source_assertion",
+    "source_location": "sensor paragraph, retrieved lines74-76",
+    "substantiation": "Q",
+    "target": "MEV-1"
+  },
+  {
+    "activity_status": "planned",
+    "actor": "Intelsat",
+    "alternatives": [
+      "Issuer statement on SEC archive is not independent technical validation"
+    ],
+    "calibration_model": null,
+    "case_id": "H1",
+    "codebook_rule_ids": [
+      "E3-R5"
+    ],
+    "codebook_subtypes": [
+      "E3.5"
+    ],
+    "event_time": "future early2020 from2019-10-29",
+    "evidence_ids": [
+      "e:P05"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "Intelsat anticipates docking in early2020; not evidence that docking had occurred.",
+    "mechanism_scope": "cooperative_servicing",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "OperatorAnticipatesDocking",
+    "proposition_id": "P05",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "planned_activity",
+    "source_location": "Business Highlights / Satellite Fleet; search exact phrase anticipated to occur",
+    "substantiation": "Q",
+    "target": "Intelsat901"
+  },
+  {
+    "activity_status": "reported_completed",
+    "actor": "Northrop / Space Logistics / Intelsat",
+    "alternatives": [
+      "Dependent operator reporting",
+      "Does not establish earlier analyst knowledge or future contact Opportunity"
+    ],
+    "calibration_model": null,
+    "case_id": "H1",
+    "codebook_rule_ids": [
+      "E1-R2",
+      "E4-R2"
+    ],
+    "codebook_subtypes": [
+      "E1.5",
+      "E4.7"
+    ],
+    "event_time": "2020-02-25T07:15:00Z",
+    "evidence_ids": [
+      "e:P06"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "Operator/manufacturer announcement reproduced by Aerotech reports completed docking.",
+    "mechanism_scope": "completed_contact_not_harmful_purpose",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "OperatorReportsCompletedDocking",
+    "proposition_id": "P06",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "reported_activity",
+    "source_location": "paragraphs1 and docking-system paragraph; retrieved lines38,46",
+    "substantiation": "Q",
+    "target": "Intelsat901"
+  },
+  {
+    "activity_status": "asserted_or_described",
+    "actor": "Space Logistics",
+    "alternatives": [
+      "No validated deliberately degrading control input or target effect envelope"
+    ],
+    "calibration_model": null,
+    "case_id": "H1",
+    "codebook_rule_ids": [
+      "E4-R1",
+      "E4-R8"
+    ],
+    "codebook_subtypes": [
+      "E4.2"
+    ],
+    "event_time": "post-docking design/operation description",
+    "evidence_ids": [
+      "e:P07"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "Announcement describes MEV maintaining combined-stack attitude/orbit after docking.",
+    "mechanism_scope": "attitude_control_function",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "DescribedCombinedStackControl",
+    "proposition_id": "P07",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "source_assertion",
+    "source_location": "paragraphs1 and docking-system paragraph; retrieved lines38,46",
+    "substantiation": "Q",
+    "target": "Intelsat901"
+  },
+  {
+    "activity_status": "reported_completed",
+    "actor": "Intelsat",
+    "alternatives": [
+      "Operator-dependent account; exact original version inaccessible"
+    ],
+    "calibration_model": null,
+    "case_id": "H1",
+    "codebook_rule_ids": [
+      "E3-R4"
+    ],
+    "codebook_subtypes": [
+      "E3.7",
+      "E7.10"
+    ],
+    "event_time": "by2020-04-17; underlying service transition earlier",
+    "evidence_ids": [
+      "e:P08"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "APSCC reproduces Intelsat announcement of return to service.",
+    "mechanism_scope": "service_not_contact_intent",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "OperatorAnnouncesReturnToService",
+    "proposition_id": "P08",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "reported_activity",
+    "source_location": "dated news entry Intelsat901; retrieved line14",
+    "substantiation": "Q",
+    "target": "Intelsat901"
+  },
+  {
+    "activity_status": "asserted_or_described",
+    "actor": "CNES / Florence Parly",
+    "alternatives": [
+      "Archive online availability not established; no full video-content adjudication"
+    ],
+    "calibration_model": null,
+    "case_id": "H2",
+    "codebook_rule_ids": [
+      "E2-R1"
+    ],
+    "codebook_subtypes": [
+      "E2.1",
+      "E3.1"
+    ],
+    "event_time": "2018-09-07",
+    "evidence_ids": [
+      "e:P09"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "CNES catalog identifies September7 speech; archive production date is later.",
+    "mechanism_scope": "archive_identity_only",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "ArchiveIdentifiesParlySpeech",
+    "proposition_id": "P09",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "source_assertion",
+    "source_location": "Résumé; production date; identification; retrieved lines230-235,271-291",
+    "substantiation": "Q",
+    "target": "Luch/Athena-Fidus context"
+  },
+  {
+    "activity_status": "asserted_or_described",
+    "actor": "Parly as speaker; Russian actor alleged",
+    "alternatives": [
+      "Underlying conduct not independently established",
+      "Mechanism differs from harmful mechanical contact",
+      "Speech copy is not independent tracking evidence"
+    ],
+    "calibration_model": null,
+    "case_id": "H2",
+    "codebook_rule_ids": [
+      "E5-R10",
+      "E2-R5"
+    ],
+    "codebook_subtypes": [
+      "E5.5",
+      "E8.4"
+    ],
+    "event_time": "2017 claimed activity;2018-09-07 speech",
+    "evidence_ids": [
+      "e:P10"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "AFP attributes to Parly an allegation of attempted satellite communications interception in2017.",
+    "mechanism_scope": "information_acquisition_allegation",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "ParlyAllegesInformationInterception",
+    "proposition_id": "P10",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "source_assertion",
+    "source_location": "AFP byline and quotation paragraph; retrieved lines258-267",
+    "substantiation": "Q",
+    "target": "Athena-Fidus"
+  },
+  {
+    "activity_status": "asserted_or_described",
+    "actor": "Parly as speaker; Russian actor alleged",
+    "alternatives": [
+      "Shared speech root with AFP and CNES",
+      "No contact-specific purpose or technical proof"
+    ],
+    "calibration_model": null,
+    "case_id": "H2",
+    "codebook_rule_ids": [
+      "E2-R5",
+      "E5-R10"
+    ],
+    "codebook_subtypes": [
+      "E5.5",
+      "E8.4"
+    ],
+    "event_time": "2018-09-07 reporting of2017 claim",
+    "evidence_ids": [
+      "e:P11"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "AP/Defense News reports the same Parly allegation; not another physical observation.",
+    "mechanism_scope": "information_acquisition_allegation",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "PressReportsSameAllegation",
+    "proposition_id": "P11",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "source_assertion",
+    "source_location": "lede; retrieved lines123-133",
+    "substantiation": "Q",
+    "target": "Athena-Fidus"
+  },
+  {
+    "activity_status": "asserted_or_described",
+    "actor": "Jonathan McDowell",
+    "alternatives": [
+      "Not raw elements with creation dates",
+      "Uncertain burn timing",
+      "Does not establish either contact possibility or global impossibility"
+    ],
+    "calibration_model": null,
+    "case_id": "H2",
+    "codebook_rule_ids": [
+      "E1-R1",
+      "E1-R6"
+    ],
+    "codebook_subtypes": [
+      "E1.3",
+      "E9.6"
+    ],
+    "event_time": "2017-10-20 event;2018-09-07 analysis",
+    "evidence_ids": [
+      "e:P12"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "McDowell estimates roughly85km with TLE/SGP4 and asks for independent recalculation.",
+    "mechanism_scope": "broad_orbital_geometry",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "AnalystEstimatesBroadEncounter",
+    "proposition_id": "P12",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "source_assertion",
+    "source_location": "analysis concluding paragraph and neighboring-satellite discussion; retrieved lines12,19",
+    "substantiation": "Q",
+    "target": "Luch / Athena-Fidus"
+  },
+  {
+    "activity_status": "asserted_or_described",
+    "actor": "Jonathan McDowell",
+    "alternatives": [
+      "Not proof of actual collection target or purpose"
+    ],
+    "calibration_model": null,
+    "case_id": "H2",
+    "codebook_rule_ids": [
+      "E9-R8"
+    ],
+    "codebook_subtypes": [
+      "E9.8"
+    ],
+    "event_time": "2017 Oct-Jan interval as described",
+    "evidence_ids": [
+      "e:P13"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "Analyst notes that the later slot was nearer PAKSAT-1R; this challenges a unique targeting interpretation.",
+    "mechanism_scope": "alternative_geometry",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "AlternativeNeighborInterpretation",
+    "proposition_id": "P13",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "unresolved_interpretation",
+    "source_location": "analysis concluding paragraph and neighboring-satellite discussion; retrieved lines12,19",
+    "substantiation": "Q",
+    "target": "Luch / PAKSAT-1R / Athena-Fidus"
+  },
+  {
+    "activity_status": "asserted_or_described",
+    "actor": "DTA observing team",
+    "alternatives": [
+      "Public availability before docking not established",
+      "Raw frames/line-of-sight distance and contact model unavailable",
+      "Reported angular geometry is not a prospective reachability certificate"
+    ],
+    "calibration_model": null,
+    "case_id": "H1",
+    "codebook_rule_ids": [
+      "E1-R1",
+      "E1-R4"
+    ],
+    "codebook_subtypes": [
+      "E1.3",
+      "E9.5"
+    ],
+    "event_time": "2020-02-24 approximately17:30UTC; table ends17:27:10",
+    "evidence_ids": [
+      "e:P14"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "DTA/AMOS paper reports last angular separation2.8arcsec, nominal projected500m conversion.",
+    "mechanism_scope": "retrospective_angular_geometry",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "ObservingTeamReportsAngularSeparation",
+    "proposition_id": "P14",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "source_assertion",
+    "source_location": "Summary; Section2/Table1; retrieved lines73-99,247-259",
+    "substantiation": "Q",
+    "target": "MEV-1 / Intelsat901"
+  },
+  {
+    "activity_status": "asserted_or_described",
+    "actor": "CSIS / Space-Track",
+    "alternatives": [
+      "Not contemporaneous2017 public evidence",
+      "Same upstream catalog may underlie other accounts",
+      "No full3D contact validation"
+    ],
+    "calibration_model": null,
+    "case_id": "H2",
+    "codebook_rule_ids": [
+      "E1-R1",
+      "E1-R6"
+    ],
+    "codebook_subtypes": [
+      "E1.3",
+      "E9.6"
+    ],
+    "event_time": "2017-2020 reconstruction;2022 version",
+    "evidence_ids": [
+      "e:P15"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "CSIS retrospective daily longitude analysis derived from Space-Track/PyEphem.",
+    "mechanism_scope": "longitude_analysis",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "RetrospectiveLongitudeAnalysis",
+    "proposition_id": "P15",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "source_assertion",
+    "source_location": "Methodology; retrieved lines125-130",
+    "substantiation": "Q",
+    "target": "Luch / neighboring spacecraft"
+  },
+  {
+    "activity_status": "asserted_or_described",
+    "actor": "Northrop / Space Logistics",
+    "alternatives": [
+      "Same operator root asP06",
+      "No historical version availability proof"
+    ],
+    "calibration_model": null,
+    "case_id": "H1",
+    "codebook_rule_ids": [
+      "E4-R10"
+    ],
+    "codebook_subtypes": [
+      "E1.5"
+    ],
+    "event_time": "2020-02-25 event; current page",
+    "evidence_ids": [
+      "e:P16"
+    ],
+    "historical_IOC_constraint_authorized": false,
+    "inference_use": "qualified_qualitative_or_relational",
+    "meaning": "Current manufacturer page reports2020 docking; current version cannot be inserted into earlier snapshots.",
+    "mechanism_scope": "retrospective_contact",
+    "modality": "attributed report; not unqualified world truth",
+    "polarity": "positive_source_assertion",
+    "predicate": "CurrentManufacturerRecallsDocking",
+    "proposition_id": "P16",
+    "qualification_scope": "Existence/content of the attributed source assertion only",
+    "reviewer_id": null,
+    "scientific_review_status": "pending_independent_adjudication",
+    "semantic_type": "source_assertion",
+    "source_location": "Mission Extension Vehicle Services; retrieved line77",
+    "substantiation": "Q",
+    "target": "Intelsat901"
+  }
+]

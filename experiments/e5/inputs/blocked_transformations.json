@@ -1,0 +1,106 @@
+[
+  {
+    "basis_proposition_ids": [
+      "P01"
+    ],
+    "control_id": "BLOCK01",
+    "proposed_inference": "Authorization proves actual exclusive purpose",
+    "reason": "Legal permission is not actual-purpose evidence",
+    "source_observation_status": "Genuine sources; proposed invalid interpretation is synthetic negative control",
+    "status": "not_authorized"
+  },
+  {
+    "basis_proposition_ids": [
+      "P03",
+      "P05"
+    ],
+    "control_id": "BLOCK02",
+    "proposed_inference": "Plan proves performance",
+    "reason": "Modality mismatch",
+    "source_observation_status": "Genuine sources; proposed invalid interpretation is synthetic negative control",
+    "status": "not_authorized"
+  },
+  {
+    "basis_proposition_ids": [
+      "P04"
+    ],
+    "control_id": "BLOCK03",
+    "proposed_inference": "Navigation sensors prove harmful-contact Capability",
+    "reason": "Missing target-effect model",
+    "source_observation_status": "Genuine sources; proposed invalid interpretation is synthetic negative control",
+    "status": "not_authorized"
+  },
+  {
+    "basis_proposition_ids": [
+      "P12"
+    ],
+    "control_id": "BLOCK04",
+    "proposed_inference": "Proximity proves contact Opportunity",
+    "reason": "Missing contact reachability model",
+    "source_observation_status": "Genuine sources; proposed invalid interpretation is synthetic negative control",
+    "status": "not_authorized"
+  },
+  {
+    "basis_proposition_ids": [
+      "P10",
+      "P11"
+    ],
+    "control_id": "BLOCK05",
+    "proposed_inference": "Interception allegation proves contact Intent",
+    "reason": "Mechanism and assertion/world mismatch",
+    "source_observation_status": "Genuine sources; proposed invalid interpretation is synthetic negative control",
+    "status": "not_authorized"
+  },
+  {
+    "basis_proposition_ids": [
+      "P10",
+      "P11"
+    ],
+    "control_id": "BLOCK06",
+    "proposed_inference": "Two press accounts independently corroborate physical conduct",
+    "reason": "Same speech root",
+    "source_observation_status": "Genuine sources; proposed invalid interpretation is synthetic negative control",
+    "status": "not_authorized"
+  },
+  {
+    "basis_proposition_ids": [
+      "P04"
+    ],
+    "control_id": "BLOCK07",
+    "proposed_inference": "Missing technical documentation proves equipment absence",
+    "reason": "No completeness/detection model",
+    "source_observation_status": "Genuine sources; proposed invalid interpretation is synthetic negative control",
+    "status": "not_authorized"
+  },
+  {
+    "basis_proposition_ids": [
+      "P14"
+    ],
+    "control_id": "BLOCK08",
+    "proposed_inference": "Precutoff observation implies precutoff public product",
+    "reason": "Event time is not dissemination",
+    "source_observation_status": "Genuine sources; proposed invalid interpretation is synthetic negative control",
+    "status": "not_authorized"
+  },
+  {
+    "basis_proposition_ids": [
+      "P04",
+      "P12"
+    ],
+    "control_id": "BLOCK09",
+    "proposed_inference": "Unresolved witness is impossible",
+    "reason": "Unknown physical inputs",
+    "source_observation_status": "Genuine sources; proposed invalid interpretation is synthetic negative control",
+    "status": "not_authorized"
+  },
+  {
+    "basis_proposition_ids": [
+      "P08"
+    ],
+    "control_id": "BLOCK10",
+    "proposed_inference": "Successful servicing excludes every adverse objective",
+    "reason": "Purposes need not be exclusive",
+    "source_observation_status": "Genuine sources; proposed invalid interpretation is synthetic negative control",
+    "status": "not_authorized"
+  }
+]

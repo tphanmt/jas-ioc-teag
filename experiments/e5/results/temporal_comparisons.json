@@ -1,0 +1,125 @@
+[
+  {
+    "alternative_id": "H1_postlaunch__integrated",
+    "analytical_version_unchanged": true,
+    "changed_question": true,
+    "comparison_class": "C",
+    "event_schema_unchanged": true,
+    "interpretation": "Newly eligible documentary information and a changed absolute horizon; not fixed-question confidence accumulation or operational warning performance",
+    "newly_retained_propositions": [
+      "P02",
+      "P03",
+      "P04"
+    ],
+    "no_longer_retained_propositions": [],
+    "numerical_confidence_change": null,
+    "physical_evolution_evaluated": false,
+    "reference_id": "H1_planning__integrated",
+    "same_absolute_horizon": false,
+    "source_correction_observed": false
+  },
+  {
+    "alternative_id": "H1_near__integrated",
+    "analytical_version_unchanged": true,
+    "changed_question": true,
+    "comparison_class": "C",
+    "event_schema_unchanged": true,
+    "interpretation": "Newly eligible documentary information and a changed absolute horizon; not fixed-question confidence accumulation or operational warning performance",
+    "newly_retained_propositions": [
+      "P05"
+    ],
+    "no_longer_retained_propositions": [],
+    "numerical_confidence_change": null,
+    "physical_evolution_evaluated": false,
+    "reference_id": "H1_postlaunch__integrated",
+    "same_absolute_horizon": false,
+    "source_correction_observed": false
+  },
+  {
+    "alternative_id": "H1_postdock__integrated",
+    "analytical_version_unchanged": true,
+    "changed_question": true,
+    "comparison_class": "C",
+    "event_schema_unchanged": true,
+    "interpretation": "Newly eligible documentary information and a changed absolute horizon; not fixed-question confidence accumulation or operational warning performance",
+    "newly_retained_propositions": [
+      "P06",
+      "P07"
+    ],
+    "no_longer_retained_propositions": [],
+    "numerical_confidence_change": null,
+    "physical_evolution_evaluated": false,
+    "reference_id": "H1_near__integrated",
+    "same_absolute_horizon": false,
+    "source_correction_observed": false
+  },
+  {
+    "alternative_id": "H1_april__integrated",
+    "analytical_version_unchanged": true,
+    "changed_question": true,
+    "comparison_class": "C",
+    "event_schema_unchanged": true,
+    "interpretation": "Newly eligible documentary information and a changed absolute horizon; not fixed-question confidence accumulation or operational warning performance",
+    "newly_retained_propositions": [
+      "P08"
+    ],
+    "no_longer_retained_propositions": [],
+    "numerical_confidence_change": null,
+    "physical_evolution_evaluated": false,
+    "reference_id": "H1_postdock__integrated",
+    "same_absolute_horizon": false,
+    "source_correction_observed": false
+  },
+  {
+    "alternative_id": "H2_pre__integrated",
+    "analytical_version_unchanged": true,
+    "changed_question": true,
+    "comparison_class": "C",
+    "event_schema_unchanged": true,
+    "interpretation": "Newly eligible documentary information and a changed absolute horizon; not fixed-question confidence accumulation or operational warning performance",
+    "newly_retained_propositions": [],
+    "no_longer_retained_propositions": [],
+    "numerical_confidence_change": null,
+    "physical_evolution_evaluated": false,
+    "reference_id": "H2_2017__integrated",
+    "same_absolute_horizon": false,
+    "source_correction_observed": false
+  },
+  {
+    "alternative_id": "H2_post__integrated",
+    "analytical_version_unchanged": true,
+    "changed_question": true,
+    "comparison_class": "C",
+    "event_schema_unchanged": true,
+    "interpretation": "Newly eligible documentary information and a changed absolute horizon; not fixed-question confidence accumulation or operational warning performance",
+    "newly_retained_propositions": [
+      "P10",
+      "P11",
+      "P12",
+      "P13"
+    ],
+    "no_longer_retained_propositions": [],
+    "numerical_confidence_change": null,
+    "physical_evolution_evaluated": false,
+    "reference_id": "H2_pre__integrated",
+    "same_absolute_horizon": false,
+    "source_correction_observed": false
+  },
+  {
+    "alternative_id": "H2_later__integrated",
+    "analytical_version_unchanged": true,
+    "changed_question": true,
+    "comparison_class": "C",
+    "event_schema_unchanged": true,
+    "interpretation": "Newly eligible documentary information and a changed absolute horizon; not fixed-question confidence accumulation or operational warning performance",
+    "newly_retained_propositions": [
+      "P15"
+    ],
+    "no_longer_retained_propositions": [],
+    "numerical_confidence_change": null,
+    "physical_evolution_evaluated": false,
+    "reference_id": "H2_post__integrated",
+    "same_absolute_horizon": false,
+    "source_correction_observed": false
+  }
+]

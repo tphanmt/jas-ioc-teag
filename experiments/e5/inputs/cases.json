@@ -1,0 +1,62 @@
+[
+  {
+    "assessed_spacecraft": "MEV-1",
+    "candidate_actors": [
+      "Space Logistics / Northrop mission operation",
+      "Intelsat target operation",
+      "unresolved event-specific control attribution"
+    ],
+    "case_id": "H1",
+    "catalog_identifiers": {
+      "Intelsat901": 26824,
+      "MEV-1": 44625
+    },
+    "coverage": "two illustrative nonexhaustive pathways; actual appendage applicability unresolved",
+    "eligibility_checks": {
+      "capability": "sensor and servicing functions reported; target harmful-effect envelope missing",
+      "dependencies": "regulator/provider/manufacturer/operator and observational roots separated",
+      "identity": "identified; later technical source is a retrospective identity cross-check",
+      "intent": "servicing declarations; no contact-specific harmful-purpose evidence",
+      "mechanism": "documented cooperative contact relevant; harmful effect not established",
+      "physical_evidence": "no qualified precutoff relative state/control/uncertainty record set",
+      "reproducibility": "excerpt corpus and source references; full versions limited",
+      "source_availability": "dated regulatory/manufacturer/provider copies; archival timestamp limitations"
+    },
+    "identity_basis": [
+      "S11"
+    ],
+    "name": "MEV-1 / Intelsat901",
+    "status": "evidence_limited_historical_application",
+    "target": "Intelsat901"
+  },
+  {
+    "assessed_spacecraft": "Luch/Olymp-K",
+    "candidate_actors": [
+      "Russian controlling actor alleged; exact event command attribution unresolved",
+      "alternative_or_unknown_controller"
+    ],
+    "case_id": "H2",
+    "catalog_identifiers": {
+      "Athena-Fidus": 39509,
+      "Luch/Olymp-K": 40258
+    },
+    "coverage": "illustrative contact pathways only; no claim of exhaustive implementation catalog",
+    "eligibility_checks": {
+      "capability": "no target-specific mechanical-contact function demonstration",
+      "dependencies": "Parly speech shared across press sources; common orbital catalog dependence unresolved",
+      "identity": "names identified in historical statements; catalog cross-check is retrospective",
+      "intent": "allegation cannot authorize contact-specific purpose",
+      "mechanism": "information-acquisition allegation mismatches harmful-contact mechanism",
+      "physical_evidence": "published approximate TLE analysis; raw sets/dissemination metadata unavailable",
+      "reproducibility": "French/English excerpts and dated analysis; full speech inaccessible",
+      "source_availability": "2018 dated reporting/analysis; no recovered eligible2017 source packet"
+    },
+    "identity_basis": [
+      "S10",
+      "S12"
+    ],
+    "name": "Luch/Olymp-K / Athena-Fidus",
+    "status": "evidence_limited_historical_application",
+    "target": "Athena-Fidus"
+  }
+]

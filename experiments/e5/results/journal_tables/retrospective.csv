@@ -1,0 +1,11 @@
+adjudication_status,basis_proposition_ids,case_id,independence_limit,independently_corroborated,proposition,prospective_input,provisional_reference_state,reference_id,reviewer_id
+pending_independent_scientific_review,"['P06', 'P14', 'P16']",H1,"Operator reports share root; independent DTA campaign corroborates approach/merged images, not direct control telemetry",False,Completed first docking on2020-02-25,False,supported,REF01,
+pending_independent_scientific_review,"['P03', 'P05']",H1,No independently reviewed actual-purpose evidence,False,Harmful-contact purpose in predocking horizon,False,unresolved,REF02,
+pending_independent_scientific_review,"['P03', 'P08']",H1,No exclusivity or completeness of actual objectives established,False,All adverse objectives absent because servicing declared,False,unresolved,REF03,
+pending_independent_scientific_review,['P07'],H1,Reported control function differs from harmful degradation,False,Harmful pointing degradation from control-service description,False,scope_mismatch,REF04,
+pending_independent_scientific_review,"['P04', 'P14']",H1,No qualified relative state/control/uncertainty/effect data or precutoff paper availability,False,Precutoff public packet certifies contact feasibility,False,not_evaluable,REF05,
+pending_independent_scientific_review,"['P09', 'P10', 'P11']",H2,Several documents share one speech; full transcript/independent language review incomplete,False,Parly made publicly reported interception allegation on2018-09-07,False,supported,REF06,
+pending_independent_scientific_review,"['P10', 'P11', 'P12']",H2,Allegation does not independently establish underlying conduct,False,Actual interception in2017,False,unresolved,REF07,
+pending_independent_scientific_review,['P10'],H2,Different adverse-effect mechanism,False,Interception allegation proves harmful-contact Intent,False,scope_mismatch,REF08,
+pending_independent_scientific_review,"['P12', 'P15']",H2,Original tracking/dissemination metadata and physical contact model missing,False,Contact-level Opportunity established in2017,False,not_evaluable,REF09,
+pending_independent_scientific_review,"['P12', 'P13', 'P15']",H2,Alternative nearer neighbor and model limits retained,False,Geometry uniquely proves Athena-Fidus was collection target,False,unresolved,REF10,

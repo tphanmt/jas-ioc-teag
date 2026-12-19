@@ -1,0 +1,21 @@
+{
+  "audited_reports": [
+    "inputs.json",
+    "configurations.json",
+    "comparisons.json",
+    "robustness.json",
+    "status_ledger.json",
+    "claims.json",
+    "joint_factor_diagnostic.json",
+    "four comparison CSVs",
+    "manifest artifact hashes"
+  ],
+  "configuration_checks_file": "independent_checks.json",
+  "configuration_count": 129,
+  "finite_numeric_comparisons": 70356,
+  "maximum_absolute_discrepancy": 0.0,
+  "reference": "Independent rational finite enumeration; accepted independent E3 qualification/DAG oracle",
+  "scope": "This audit checks implementation outputs for the sealed synthetic study, not empirical replication or source truth",
+  "status": "passed",
+  "tolerance": 1e-12
+}

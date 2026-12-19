@@ -1,0 +1,42 @@
+[
+  {
+    "consequence": "No raw PDF hash; short extracted span and regulator identity preserved",
+    "result": "direct403; later indexed PDF text accessible",
+    "url": "https://docs.fcc.gov/public/attachments/DA-19-584A1.pdf"
+  },
+  {
+    "consequence": "Use attributed reproduction with dependency qualification",
+    "result": "403",
+    "url": "https://news.northropgrumman.com/news/releases/northrop-grumman-successfully-completes-historic-first-docking-of-mission-extension-vehicle-with-intelsat-901-satellite"
+  },
+  {
+    "consequence": "No full speech transcript obtained; use clearly labeled reporting",
+    "result": "JS/cookies wall",
+    "url": "https://www.vie-publique.fr/discours/206663-declaration-de-mme-florence-parly-ministre-des-armees-sur-la-defense-s"
+  },
+  {
+    "consequence": "Archive completeness unresolved",
+    "result": "not accessible",
+    "url": "https://archives.defense.gouv.fr/actualites/articles/direct-florence-parly-s-exprime-sur-les-enjeux-de-l-espace-pour-la-defense"
+  },
+  {
+    "consequence": "Cached search text is discovery only; use APSCC reproduction",
+    "result": "redirects to current SES investors page",
+    "url": "https://investors.intelsat.com/news-releases/news-release-details/intelsat-901-satellite-returns-service-using-northrop-grummans/"
+  },
+  {
+    "consequence": "Not used as collected primary document",
+    "result": "404 on supplied lead",
+    "url": "https://www.unoosa.org/documents/pdf/copuos/stsc/2023/TPs/thursday-9feb-am/US_SpaceLogistics_COPUOS_2023.pdf"
+  },
+  {
+    "consequence": "No historical element set obtained; review request template provided",
+    "result": "email identity and CAPTCHA required",
+    "url": "https://celestrak.org/NORAD/archives/request.php"
+  },
+  {
+    "consequence": "No authenticated historical record set used",
+    "result": "public docs available; historical-data API needs login",
+    "url": "https://www.space-track.org/documentation"
+  }
+]

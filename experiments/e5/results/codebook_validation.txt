@@ -1,0 +1,1 @@
+PASS: 9 families, 83 unique subtypes, 99 unique rules; G1–G6 contracts; raw min order/idempotence/replay toy tests

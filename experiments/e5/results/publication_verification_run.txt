@@ -1,0 +1,6 @@
+{
+  "status": "passed_source_data_contract",
+  "journal_csvs": 3,
+  "figure_source_csvs": 3,
+  "rendered_pixels_and_scientific_prose": "not independently certified"
+}

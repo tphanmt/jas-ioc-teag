@@ -1,0 +1,15 @@
+case_id,stage,incoming_id,status,raw_peak,possibility,necessity,width,path_count_lower,path_count_upper,path_count_gap,aggregate_surprisal,information_content,information_content_complement,information_rounding,signed_width_reduction,withheld_reasons
+B0,0,,consistent,1.0,1.0,0.0,1.0,0.0,2.0,2.0,,,,,,
+B1,1,B1:cap,partial_conflict,0.2,1.0,0.0,1.0,0.0,2.0,2.0,1.6094379124341003,0.8,0.2,binary64,0.0,
+B2,2,D:O-,partial_conflict,0.2,1.0,0.0,1.0,0.0,2.0,2.0,1.6094379124341003,0.8,0.2,binary64,0.0,
+B3,2,B3:O-,total_contradiction,0.0,,,,,,,,,,,,"K=0: normalized possibility, necessity, width and posterior Choquet integrals undefined"
+B4,1,B4:I-,consistent,1.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,1.0,
+B5,3,A:I,consistent,1.0,1.0,1.0,0.0,1.0,2.0,1.0,,,,,1.0,
+B6,4,B6:cap,partial_conflict,0.5,1.0,0.6,0.4,0.6,2.0,1.4,0.6931471805599453,0.5,0.5,binary64,-0.20000000000000007,
+B7,4,B7:cap,partial_conflict,0.2,1.0,0.0,1.0,0.0,2.0,2.0,1.6094379124341003,0.8,0.2,binary64,-0.8,
+B8,2,A:C,consistent,1.0,1.0,0.0,1.0,0.0,2.0,2.0,1.6094379124341003,0.8,0.2,binary64,0.0,
+calibration_unavailable,3,A:I,calibration_unavailable,,,,,,,,,,,,,Numerical compatibility calibration explicitly unavailable; no numerical kernels evaluated
+incomplete_coverage,3,C:I,incomplete_pathway_coverage,1.0,0.2,0.0,0.2,0.0,0.4,0.4,1.6094379124341003,0.8,0.2,binary64,0.8,Bounds apply only to modeled pathways; mechanism-wide exclusion withheld
+inconclusive_compatibility,3,A:I,compatibility_inconclusive,1.0,,,,,,,1.6094379124341003,0.8,0.2,binary64,,Full threat membership unresolved; do not convert incomplete witness evaluation to false
+near_zero,1,tiny:O,consistent,1.0,1.0,0.0,1.0,0.0,2.0,2.0,690.7755278982137,1.0,1.0000000000000237e-300,rounded_to_one_finite_surprisal,0.0,
+smallest_positive,1,tiny:cap,partial_conflict,5e-324,1.0,0.0,1.0,0.0,2.0,2.0,744.4400719213812,1.0,5e-324,rounded_to_one_finite_surprisal,0.0,

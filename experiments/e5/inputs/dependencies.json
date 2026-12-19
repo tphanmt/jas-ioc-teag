@@ -1,0 +1,64 @@
+[
+  {
+    "consequence": "No independent physical corroboration from document multiplicity",
+    "dependency_id": "DEP01",
+    "root_ids": [
+      "root:ParlySpeech20180907"
+    ],
+    "source_ids": [
+      "S07",
+      "S08",
+      "S09"
+    ],
+    "status": "same_underlying_speech"
+  },
+  {
+    "consequence": "Current retrospective page and original announcement/reproduction are not separate physical observations",
+    "dependency_id": "DEP02",
+    "root_ids": [
+      "root:NGdock20200226"
+    ],
+    "source_ids": [
+      "S05",
+      "S13"
+    ],
+    "status": "same_operator_docking_report"
+  },
+  {
+    "consequence": "No independent orbital corroboration weight; underlying original products unavailable",
+    "dependency_id": "DEP03",
+    "root_ids": [
+      "root:McDowellTLE20180907",
+      "root:CSISSpaceTrack2022"
+    ],
+    "source_ids": [
+      "S10",
+      "S12"
+    ],
+    "status": "shared_upstream_catalog_possible_not_adjudicated"
+  },
+  {
+    "consequence": "No assertion of independent engineering proof from distinct company URLs",
+    "dependency_id": "DEP04",
+    "root_ids": [],
+    "source_ids": [
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "status": "distinct_documentary_acts_with_industry_mission_dependencies_unresolved"
+  },
+  {
+    "consequence": "Approach geometry can provisionally corroborate approach; not direct harmful-purpose or contact-control verification",
+    "dependency_id": "DEP05",
+    "root_ids": [
+      "root:DTAPhantomEchoes2020"
+    ],
+    "source_ids": [
+      "S11"
+    ],
+    "status": "separate_observing_campaign_from_operator_reporting; expert_independence_review_pending"
+  }
+]

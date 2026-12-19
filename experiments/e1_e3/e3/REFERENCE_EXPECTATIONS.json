@@ -1,0 +1,439 @@
+{
+  "ASSERT": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0
+    ]
+  },
+  "D1": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0,
+      1.0
+    ]
+  },
+  "D2": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0
+    ]
+  },
+  "D3": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0,
+      1.0
+    ]
+  },
+  "D4": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0
+    ]
+  },
+  "D5": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.8,
+        0.2
+      ]
+    ],
+    "raw_peaks": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "D6": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      0.2
+    ]
+  },
+  "D7": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      null
+    ],
+    "raw_peaks": [
+      null
+    ]
+  },
+  "D8": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0
+    ]
+  },
+  "P1": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0
+    ]
+  },
+  "P2": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0
+    ]
+  },
+  "P3": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0
+    ]
+  },
+  "P4": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0
+    ]
+  },
+  "P5": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0
+    ]
+  },
+  "P6": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      null
+    ],
+    "raw_peaks": [
+      null
+    ]
+  },
+  "R1": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.8,
+        0.2
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0,
+      1.0
+    ]
+  },
+  "R2": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.8,
+        0.2
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0,
+      1.0
+    ]
+  },
+  "R2_ALT": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.8,
+        0.2
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0,
+      1.0
+    ]
+  },
+  "R3": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.8,
+        0.2
+      ],
+      [
+        0.2,
+        0.0,
+        0.2
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0,
+      1.0,
+      0.2
+    ]
+  },
+  "R4": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0,
+      1.0
+    ]
+  },
+  "R5": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.8,
+        0.2
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0,
+      1.0
+    ]
+  },
+  "R6": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.8,
+        0.2
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.8,
+        0.2
+      ],
+      [
+        1.0,
+        0.8,
+        0.2
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "R6_RETRO": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.8,
+        0.2
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0,
+      1.0
+    ]
+  },
+  "R7": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.8,
+        0.2
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      1.0,
+      1.0
+    ]
+  },
+  "R8": {
+    "basis": "Approved protocol values; P/qualification-only and supplemental fixtures independently derived under stated stipulations",
+    "event_triples": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_peaks": [
+      0.2,
+      1.0
+    ]
+  }
+}

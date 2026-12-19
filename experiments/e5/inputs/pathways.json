@@ -1,0 +1,48 @@
+[
+  {
+    "Luch_applicability": "unresolved; broad proximity is insufficient",
+    "MEV_applicability": "servicing contact documented retrospectively; harmful-effect transfer unvalidated",
+    "functional_requirements": [
+      "controlled approach and capture/contact",
+      "actuation able deliberately to degrade target attitude-pointing",
+      "target-specific coupling and response"
+    ],
+    "missing": [
+      "historically available relative state and uncertainty",
+      "target interface/attitude/load response",
+      "actuation and effect envelope"
+    ],
+    "name": "direct body-interface contact",
+    "pathway_id": "A",
+    "physical_requirements": [
+      "target-relative approach/reachability under uncertainty",
+      "contact-interface access",
+      "relative attitude/motion and contact-control compatibility within horizon"
+    ],
+    "time_requirement": "common physical/functional validity interval; not source-date coincidence",
+    "witness_status": "unresolved_no_qualified_joint_physical_model"
+  },
+  {
+    "Luch_applicability": "unresolved",
+    "MEV_applicability": "not demonstrated by retrieved records; not structurally excluded",
+    "functional_requirements": [
+      "applicable capture/manipulation functions",
+      "reach and loading capacity",
+      "effect-producing target response"
+    ],
+    "missing": [
+      "appendage geometry/capture model",
+      "technical availability",
+      "force/torque and adverse-response model"
+    ],
+    "name": "appendage capture/manipulation",
+    "pathway_id": "B",
+    "physical_requirements": [
+      "reachable target appendage geometry",
+      "controlled relative motion/attitude",
+      "common temporal access"
+    ],
+    "time_requirement": "same implementation and horizon",
+    "witness_status": "unresolved_no_qualified_joint_physical_model"
+  }
+]

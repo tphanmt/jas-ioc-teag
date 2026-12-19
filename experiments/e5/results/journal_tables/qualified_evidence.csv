@@ -1,0 +1,17 @@
+proposition_id,source_id,semantic_type,meaning,substantiation,scope,review_status,historical_IOC_constraint_authorized
+P01,S01,source_assertion,FCC notice reports conditional operational authority; not a demonstration of future feasibility.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P02,S02,reported_activity,Launch provider reports MEV-1 launch/insertion; no contact-feasibility claim.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P03,S02,planned_activity,Future docking and attitude/orbit-control service described; not performed docking or proof of harmless exclusivity.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P04,S03,source_assertion,"Manufacturer describes navigation/docking sensor functions, not harmful-contact performance against target.",Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P05,S04,planned_activity,Intelsat anticipates docking in early2020; not evidence that docking had occurred.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P06,S05,reported_activity,Operator/manufacturer announcement reproduced by Aerotech reports completed docking.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P07,S05,source_assertion,Announcement describes MEV maintaining combined-stack attitude/orbit after docking.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P08,S06,reported_activity,APSCC reproduces Intelsat announcement of return to service.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P09,S07,source_assertion,CNES catalog identifies September7 speech; archive production date is later.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P10,S08,source_assertion,AFP attributes to Parly an allegation of attempted satellite communications interception in2017.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P11,S09,source_assertion,AP/Defense News reports the same Parly allegation; not another physical observation.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P12,S10,source_assertion,McDowell estimates roughly85km with TLE/SGP4 and asks for independent recalculation.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P13,S10,unresolved_interpretation,Analyst notes that the later slot was nearer PAKSAT-1R; this challenges a unique targeting interpretation.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P14,S11,source_assertion,"DTA/AMOS paper reports last angular separation2.8arcsec, nominal projected500m conversion.",Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P15,S12,source_assertion,CSIS retrospective daily longitude analysis derived from Space-Track/PyEphem.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False
+P16,S13,source_assertion,Current manufacturer page reports2020 docking; current version cannot be inserted into earlier snapshots.,Q,Existence/content of the attributed source assertion only,pending_independent_adjudication,False

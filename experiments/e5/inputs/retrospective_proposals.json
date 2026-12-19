@@ -1,0 +1,154 @@
+[
+  {
+    "adjudication_status": "pending_independent_scientific_review",
+    "basis_proposition_ids": [
+      "P06",
+      "P14",
+      "P16"
+    ],
+    "case_id": "H1",
+    "independence_limit": "Operator reports share root; independent DTA campaign corroborates approach/merged images, not direct control telemetry",
+    "independently_corroborated": false,
+    "proposition": "Completed first docking on2020-02-25",
+    "prospective_input": false,
+    "provisional_reference_state": "supported",
+    "reference_id": "REF01",
+    "reviewer_id": null
+  },
+  {
+    "adjudication_status": "pending_independent_scientific_review",
+    "basis_proposition_ids": [
+      "P03",
+      "P05"
+    ],
+    "case_id": "H1",
+    "independence_limit": "No independently reviewed actual-purpose evidence",
+    "independently_corroborated": false,
+    "proposition": "Harmful-contact purpose in predocking horizon",
+    "prospective_input": false,
+    "provisional_reference_state": "unresolved",
+    "reference_id": "REF02",
+    "reviewer_id": null
+  },
+  {
+    "adjudication_status": "pending_independent_scientific_review",
+    "basis_proposition_ids": [
+      "P03",
+      "P08"
+    ],
+    "case_id": "H1",
+    "independence_limit": "No exclusivity or completeness of actual objectives established",
+    "independently_corroborated": false,
+    "proposition": "All adverse objectives absent because servicing declared",
+    "prospective_input": false,
+    "provisional_reference_state": "unresolved",
+    "reference_id": "REF03",
+    "reviewer_id": null
+  },
+  {
+    "adjudication_status": "pending_independent_scientific_review",
+    "basis_proposition_ids": [
+      "P07"
+    ],
+    "case_id": "H1",
+    "independence_limit": "Reported control function differs from harmful degradation",
+    "independently_corroborated": false,
+    "proposition": "Harmful pointing degradation from control-service description",
+    "prospective_input": false,
+    "provisional_reference_state": "scope_mismatch",
+    "reference_id": "REF04",
+    "reviewer_id": null
+  },
+  {
+    "adjudication_status": "pending_independent_scientific_review",
+    "basis_proposition_ids": [
+      "P04",
+      "P14"
+    ],
+    "case_id": "H1",
+    "independence_limit": "No qualified relative state/control/uncertainty/effect data or precutoff paper availability",
+    "independently_corroborated": false,
+    "proposition": "Precutoff public packet certifies contact feasibility",
+    "prospective_input": false,
+    "provisional_reference_state": "not_evaluable",
+    "reference_id": "REF05",
+    "reviewer_id": null
+  },
+  {
+    "adjudication_status": "pending_independent_scientific_review",
+    "basis_proposition_ids": [
+      "P09",
+      "P10",
+      "P11"
+    ],
+    "case_id": "H2",
+    "independence_limit": "Several documents share one speech; full transcript/independent language review incomplete",
+    "independently_corroborated": false,
+    "proposition": "Parly made publicly reported interception allegation on2018-09-07",
+    "prospective_input": false,
+    "provisional_reference_state": "supported",
+    "reference_id": "REF06",
+    "reviewer_id": null
+  },
+  {
+    "adjudication_status": "pending_independent_scientific_review",
+    "basis_proposition_ids": [
+      "P10",
+      "P11",
+      "P12"
+    ],
+    "case_id": "H2",
+    "independence_limit": "Allegation does not independently establish underlying conduct",
+    "independently_corroborated": false,
+    "proposition": "Actual interception in2017",
+    "prospective_input": false,
+    "provisional_reference_state": "unresolved",
+    "reference_id": "REF07",
+    "reviewer_id": null
+  },
+  {
+    "adjudication_status": "pending_independent_scientific_review",
+    "basis_proposition_ids": [
+      "P10"
+    ],
+    "case_id": "H2",
+    "independence_limit": "Different adverse-effect mechanism",
+    "independently_corroborated": false,
+    "proposition": "Interception allegation proves harmful-contact Intent",
+    "prospective_input": false,
+    "provisional_reference_state": "scope_mismatch",
+    "reference_id": "REF08",
+    "reviewer_id": null
+  },
+  {
+    "adjudication_status": "pending_independent_scientific_review",
+    "basis_proposition_ids": [
+      "P12",
+      "P15"
+    ],
+    "case_id": "H2",
+    "independence_limit": "Original tracking/dissemination metadata and physical contact model missing",
+    "independently_corroborated": false,
+    "proposition": "Contact-level Opportunity established in2017",
+    "prospective_input": false,
+    "provisional_reference_state": "not_evaluable",
+    "reference_id": "REF09",
+    "reviewer_id": null
+  },
+  {
+    "adjudication_status": "pending_independent_scientific_review",
+    "basis_proposition_ids": [
+      "P12",
+      "P13",
+      "P15"
+    ],
+    "case_id": "H2",
+    "independence_limit": "Alternative nearer neighbor and model limits retained",
+    "independently_corroborated": false,
+    "proposition": "Geometry uniquely proves Athena-Fidus was collection target",
+    "prospective_input": false,
+    "provisional_reference_state": "unresolved",
+    "reference_id": "REF10",
+    "reviewer_id": null
+  }
+]

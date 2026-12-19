@@ -1,0 +1,482 @@
+[
+  {
+    "family_id": "H1_near_interpretation_models",
+    "model_ids": [
+      "H1_near__integrated",
+      "H1_near__strict_archive",
+      "H1_near__remove_root",
+      "H1_near__assertions_only",
+      "H1_near__actor_link_conditional",
+      "H1_near__witness_A_possible_conditional",
+      "H1_near__witness_A_absent_conditional",
+      "H1_near__A_catalog_only",
+      "H1_near__no_semantic_transfer"
+    ],
+    "model_outcomes": [
+      {
+        "comparison_role": "baseline",
+        "conditions": {},
+        "configuration_id": "H1_near__integrated",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "substantive_alternative",
+        "conditions": {},
+        "configuration_id": "H1_near__strict_archive",
+        "logical_status": null,
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [],
+        "scientific_status": "historical_reconstruction_not_evaluable",
+        "source_policy": "strict_independent_capture",
+        "withholding_reasons": [
+          "No eligible case-specific historical evidence snapshot under this cutoff/policy; assessment not executed",
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "substantive_alternative",
+        "conditions": {},
+        "configuration_id": "H1_near__remove_root",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P01",
+          "P04",
+          "P05"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "no_op_control",
+        "conditions": {},
+        "configuration_id": "H1_near__assertions_only",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "substantive_alternative",
+        "conditions": {
+          "actor_link": true
+        },
+        "configuration_id": "H1_near__actor_link_conditional",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "substantive_alternative",
+        "conditions": {
+          "K_A": true
+        },
+        "configuration_id": "H1_near__witness_A_possible_conditional",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "substantive_alternative",
+        "conditions": {
+          "K_A": false
+        },
+        "configuration_id": "H1_near__witness_A_absent_conditional",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "substantive_alternative",
+        "conditions": {},
+        "configuration_id": "H1_near__A_catalog_only",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A"
+        ],
+        "retained_proposition_ids": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "no_op_control",
+        "conditions": {},
+        "configuration_id": "H1_near__no_semantic_transfer",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      }
+    ],
+    "no_op_control_ids": [
+      "H1_near__assertions_only",
+      "H1_near__no_semantic_transfer"
+    ],
+    "numerical_ranges": null,
+    "reason": "No authorized historical numerical calibration; four named interpretation configurations across both families are no-op controls, not distinct interpretation alternatives",
+    "substantive_alternative_ids": [
+      "H1_near__strict_archive",
+      "H1_near__remove_root",
+      "H1_near__actor_link_conditional",
+      "H1_near__witness_A_possible_conditional",
+      "H1_near__witness_A_absent_conditional",
+      "H1_near__A_catalog_only"
+    ]
+  },
+  {
+    "family_id": "H2_post_interpretation_models",
+    "model_ids": [
+      "H2_post__integrated",
+      "H2_post__strict_archive",
+      "H2_post__remove_root",
+      "H2_post__assertions_only",
+      "H2_post__actor_link_conditional",
+      "H2_post__witness_A_possible_conditional",
+      "H2_post__witness_A_absent_conditional",
+      "H2_post__A_catalog_only",
+      "H2_post__no_semantic_transfer"
+    ],
+    "model_outcomes": [
+      {
+        "comparison_role": "baseline",
+        "conditions": {},
+        "configuration_id": "H2_post__integrated",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P10",
+          "P11",
+          "P12",
+          "P13"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "substantive_alternative",
+        "conditions": {},
+        "configuration_id": "H2_post__strict_archive",
+        "logical_status": null,
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [],
+        "scientific_status": "historical_reconstruction_not_evaluable",
+        "source_policy": "strict_independent_capture",
+        "withholding_reasons": [
+          "No eligible case-specific historical evidence snapshot under this cutoff/policy; assessment not executed",
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "substantive_alternative",
+        "conditions": {},
+        "configuration_id": "H2_post__remove_root",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P12",
+          "P13"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "no_op_control",
+        "conditions": {},
+        "configuration_id": "H2_post__assertions_only",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P10",
+          "P11",
+          "P12",
+          "P13"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "substantive_alternative",
+        "conditions": {
+          "actor_link": true
+        },
+        "configuration_id": "H2_post__actor_link_conditional",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P10",
+          "P11",
+          "P12",
+          "P13"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "substantive_alternative",
+        "conditions": {
+          "K_A": true
+        },
+        "configuration_id": "H2_post__witness_A_possible_conditional",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P10",
+          "P11",
+          "P12",
+          "P13"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "substantive_alternative",
+        "conditions": {
+          "K_A": false
+        },
+        "configuration_id": "H2_post__witness_A_absent_conditional",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P10",
+          "P11",
+          "P12",
+          "P13"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "substantive_alternative",
+        "conditions": {},
+        "configuration_id": "H2_post__A_catalog_only",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A"
+        ],
+        "retained_proposition_ids": [
+          "P10",
+          "P11",
+          "P12",
+          "P13"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      },
+      {
+        "comparison_role": "no_op_control",
+        "conditions": {},
+        "configuration_id": "H2_post__no_semantic_transfer",
+        "logical_status": "unresolved",
+        "pathway_catalog": [
+          "A",
+          "B"
+        ],
+        "retained_proposition_ids": [
+          "P10",
+          "P11",
+          "P12",
+          "P13"
+        ],
+        "scientific_status": "evidence_limited_pending_independent_adjudication",
+        "source_policy": "public_dated_document_reconstruction_v1",
+        "withholding_reasons": [
+          "No authorized historical observation-to-compatibility or cross-channel calibration model; no empirical TEAG bounds or surrogate vacuous field reported",
+          "No qualified historically eligible target-relative state/uncertainty, technical effect envelope and common-pathway physical model",
+          "Independent historical/multilingual and physical/technical adjudication pending"
+        ]
+      }
+    ],
+    "no_op_control_ids": [
+      "H2_post__assertions_only",
+      "H2_post__no_semantic_transfer"
+    ],
+    "numerical_ranges": null,
+    "reason": "No authorized historical numerical calibration; four named interpretation configurations across both families are no-op controls, not distinct interpretation alternatives",
+    "substantive_alternative_ids": [
+      "H2_post__strict_archive",
+      "H2_post__remove_root",
+      "H2_post__actor_link_conditional",
+      "H2_post__witness_A_possible_conditional",
+      "H2_post__witness_A_absent_conditional",
+      "H2_post__A_catalog_only"
+    ]
+  }
+]

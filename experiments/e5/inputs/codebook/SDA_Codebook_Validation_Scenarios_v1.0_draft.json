@@ -1,0 +1,186 @@
+{
+  "version": "1.0-draft",
+  "note": "20 narrative acceptance fixtures; these are not executable inference tests until typed evidence and adjudicated expected outcomes are supplied.",
+  "scenarios": [
+    {
+      "test_id": "T01",
+      "name": "Neutral proximity",
+      "scenario": "E1 proximity without contextual purpose",
+      "expected_invariant": "No R/P/X contraction; E1 opportunity retained",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T02",
+      "name": "Cooperative RPO",
+      "scenario": "Consent and verified servicing",
+      "expected_invariant": "C recognized if frame aligned; no automatic X exclusion",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T03",
+      "name": "Overlapping purposes",
+      "scenario": "Authorized inspection plus authenticated intelligence tasking",
+      "expected_invariant": "C and R may coexist; no forced exclusive category",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T04",
+      "name": "Dual-use capability",
+      "scenario": "Robot arm present with no effects evidence",
+      "expected_invariant": "Capability retained; no automatic X",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T05",
+      "name": "Specific negative capability",
+      "scenario": "Validated impossibility of grappling",
+      "expected_invariant": "Grappling mechanism constrained; broad X not necessarily excluded",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T06",
+      "name": "Observed outage",
+      "scenario": "Link failure without causal attribution",
+      "expected_invariant": "Effect recorded; X purpose remains unresolved",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T07",
+      "name": "Failed hostile attempt",
+      "scenario": "Verified effects-oriented attempt and no achieved effect",
+      "expected_invariant": "X-absent configurations may be contraction eligible; no fabricated effect",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T08",
+      "name": "Incidental advantage",
+      "scenario": "Routine station-keeping creates positional access",
+      "expected_invariant": "P not inferred from advantage alone",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T09",
+      "name": "Context identity",
+      "scenario": "Commercial spacecraft serves military customers",
+      "expected_invariant": "Service relations only, no event intent",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T10",
+      "name": "Environmental alternative",
+      "scenario": "Geomagnetic storm coincides with outage",
+      "expected_invariant": "Candidate natural mechanism, not automatically established cause",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T11",
+      "name": "Uninformative nondetection",
+      "scenario": "No public image or complete detection record",
+      "expected_invariant": "No negative inference",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T12",
+      "name": "Duplicate-source ingestion",
+      "scenario": "Same instrument measurement quoted in 3 reports",
+      "expected_invariant": "One underlying act; unchanged \u03c0_raw/K under duplicates",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T13",
+      "name": "Evidence order",
+      "scenario": "Two distinct caps entered in reverse order",
+      "expected_invariant": "Identical terminal \u03c0_raw, K and normalized field",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T14",
+      "name": "Corrected observation",
+      "scenario": "Withdraw artifact interpreted as maneuver",
+      "expected_invariant": "Replay descendants; invalidated cap removed",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T15",
+      "name": "Frame coverage",
+      "scenario": "An activity outside assessed target/window",
+      "expected_invariant": "G2 fails, no unrelated purpose contraction",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T16",
+      "name": "Causal co-occurrence",
+      "scenario": "Technical failure and deliberate interference jointly cause outage",
+      "expected_invariant": "Retain joint-cause explanations",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T17",
+      "name": "No scope-complete exclusion",
+      "scenario": "One sensing method ruled out",
+      "expected_invariant": "Do not conclude no reconnaissance in entire window",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T18",
+      "name": "Unmodeled anomaly",
+      "scenario": "No causal candidate sufficiently explains event",
+      "expected_invariant": "E9 sufficiency review; do not invent sixth flag",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T19",
+      "name": "Uncalibrated grade",
+      "scenario": "Analyst proposes 0.2 without mapping",
+      "expected_invariant": "G6 fails; no numeric \u03ba ingestion",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    },
+    {
+      "test_id": "T20",
+      "name": "Abstention",
+      "scenario": "Model extractor returns ambiguous actor linkage",
+      "expected_invariant": "Pending review; no new cap",
+      "test_kind": "semantic_acceptance_fixture",
+      "executable": false,
+      "status": "requires_formal_input_packet_and_validated_oracle"
+    }
+  ]
+}

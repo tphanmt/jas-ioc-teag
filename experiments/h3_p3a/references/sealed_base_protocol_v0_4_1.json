@@ -1,0 +1,307 @@
+{
+  "actual_freeze_approval": null,
+  "cross_event_comparisons": [
+    {
+      "cutoff": "2026-10-12T00:00:00Z",
+      "events": [
+        "H3-FIXED-16-20-candidate-v1",
+        "H3-FIXED-17-20-candidate-v1"
+      ],
+      "executed": false,
+      "kind": "horizon_sensitivity_not_pure_information_gain"
+    },
+    {
+      "cutoff": "2026-10-13T12:00:00Z",
+      "events": [
+        "H3-FIXED-16-20-candidate-v1",
+        "H3-FIXED-17-20-candidate-v1"
+      ],
+      "executed": false,
+      "kind": "horizon_sensitivity_not_pure_information_gain"
+    },
+    {
+      "cutoff": "2026-10-15T00:00:00Z",
+      "events": [
+        "H3-FIXED-16-20-candidate-v1",
+        "H3-FIXED-17-20-candidate-v1"
+      ],
+      "executed": false,
+      "kind": "horizon_sensitivity_not_pure_information_gain"
+    }
+  ],
+  "current_source_gate_state": {
+    "actual_historical_source_qualification": {
+      "decision_ref": null,
+      "status": "historical_availability_unresolved",
+      "version_integrity_established": false
+    },
+    "hypothetical_policy_evaluation": {
+      "actual_qualification_implied": false,
+      "assumptions_independently_verified": false,
+      "status": "conditional_scenarios_only"
+    },
+    "source_review": {
+      "availability": {
+        "adjudicator": null,
+        "decision_ref": null,
+        "status": "pending"
+      },
+      "fidelity": {
+        "adjudicator": null,
+        "decision_ref": null,
+        "status": "pending"
+      },
+      "governance_mode": "author_adjudicated_non_independent",
+      "independent_human_review_performed": false
+    },
+    "use_specific_scientific_authorization": {
+      "authorizer": null,
+      "decision_ref": null,
+      "exact_use": null,
+      "governance_mode": "author_adjudicated_non_independent",
+      "status": "withheld"
+    }
+  },
+  "event_definitions_preserved": [
+    {
+      "cutoffs": [
+        "2026-10-12T00:00:00Z",
+        "2026-10-13T12:00:00Z",
+        "2026-10-15T00:00:00Z"
+      ],
+      "end": "2026-10-20T00:00:00Z",
+      "freeze_status": "not_approved",
+      "id": "H3-FIXED-16-20-candidate-v1",
+      "proposed_endpoint_convention": "[start,end)",
+      "start": "2026-10-16T00:00:00Z"
+    },
+    {
+      "cutoffs": [
+        "2026-10-12T00:00:00Z",
+        "2026-10-13T12:00:00Z",
+        "2026-10-15T00:00:00Z",
+        "2026-10-16T12:00:00Z"
+      ],
+      "end": "2026-10-20T00:00:00Z",
+      "freeze_status": "not_approved",
+      "id": "H3-FIXED-17-20-candidate-v1",
+      "proposed_endpoint_convention": "[start,end)",
+      "start": "2026-10-17T00:00:00Z"
+    }
+  ],
+  "governance": {
+    "automated_llm_checks_never_counted_as_independent_human_review": true,
+    "deterministic_verification_preferred": true,
+    "empirical_accuracy_metrics_withheld": {
+      "UIR": null,
+      "precision": null,
+      "reason": "author_adjudicated_no_independent_reference",
+      "recall": null
+    },
+    "external_human_reviewers_required_for_freeze": false,
+    "future_external_review_addendum_supported": true,
+    "independent_human_review_performed": false,
+    "mode": "solo_author_adjudicated_with_sensitivity_branches",
+    "review_independence": "author_adjudicated_non_independent"
+  },
+  "human_protocol": {
+    "file": "FINAL_PROTOCOL.md",
+    "sha256": "eab966cef40558ffb6b952016346a88c9dee69abc982609cb5f1c9def661bee6"
+  },
+  "invariants": [
+    "absolute event",
+    "object/actor uncertainty frame",
+    "mechanism/effect",
+    "pathways",
+    "model/requirement versions",
+    "structural domain",
+    "review/permission policy",
+    "sensitivity branch"
+  ],
+  "no_requirement_to_resolve_all_future_scientific_findings_before_design_freeze": true,
+  "original_E5_relationship": "Native H1/H2 rolling 24h retained unchanged; new H3 fixed 72h/96h separately versioned extensions",
+  "primary_cutoff_to_event_start_hours": [
+    96,
+    24
+  ],
+  "primary_cutoffs": [
+    "2026-10-12T00:00:00Z",
+    "2026-10-15T00:00:00Z"
+  ],
+  "primary_event_id": "H3-FIXED-16-20-candidate-v1",
+  "primary_justification": "Preserve full original calendar-episode scope; earliest/latest original pre-window information contrast; independent of CSIS or prose qualification",
+  "primary_unchanged_if_sources_fail_qualification": true,
+  "prior_design_source": {
+    "file": "return_package/case_and_cutoff_plan.md",
+    "sha256": "b48b3d21f4512d1246018249b8320b471598762db2f91a5adf19ebb0b07b4831"
+  },
+  "provisional_identity": {
+    "Cosmos_2612_alias": "provisional_carried_via_sensitivity_branches_I-A_and_I-B",
+    "accepted_preliminary_scope_decision": null,
+    "candidate_assessed_catalog_object": 68762,
+    "candidate_target_catalog_object": 59103,
+    "episode_and_target_association": "provisional_carried_via_sensitivity_branches",
+    "historical_identity_continuity": "unresolved",
+    "historical_operator_command": "unresolved",
+    "purpose": "unresolved"
+  },
+  "same_event_comparisons": [
+    {
+      "cutoffs": [
+        "2026-10-12T00:00:00Z",
+        "2026-10-13T12:00:00Z"
+      ],
+      "event_id": "H3-FIXED-16-20-candidate-v1",
+      "executed": false,
+      "kind": "same_event_fixed_absolute_horizon_information_comparison",
+      "tier": "secondary"
+    },
+    {
+      "cutoffs": [
+        "2026-10-12T00:00:00Z",
+        "2026-10-15T00:00:00Z"
+      ],
+      "event_id": "H3-FIXED-16-20-candidate-v1",
+      "executed": false,
+      "kind": "same_event_fixed_absolute_horizon_information_comparison",
+      "tier": "primary"
+    },
+    {
+      "cutoffs": [
+        "2026-10-13T12:00:00Z",
+        "2026-10-15T00:00:00Z"
+      ],
+      "event_id": "H3-FIXED-16-20-candidate-v1",
+      "executed": false,
+      "kind": "same_event_fixed_absolute_horizon_information_comparison",
+      "tier": "secondary"
+    },
+    {
+      "cutoffs": [
+        "2026-10-12T00:00:00Z",
+        "2026-10-13T12:00:00Z"
+      ],
+      "event_id": "H3-FIXED-17-20-candidate-v1",
+      "executed": false,
+      "kind": "same_event_fixed_absolute_horizon_information_comparison",
+      "tier": "secondary"
+    },
+    {
+      "cutoffs": [
+        "2026-10-12T00:00:00Z",
+        "2026-10-15T00:00:00Z"
+      ],
+      "event_id": "H3-FIXED-17-20-candidate-v1",
+      "executed": false,
+      "kind": "same_event_fixed_absolute_horizon_information_comparison",
+      "tier": "secondary"
+    },
+    {
+      "cutoffs": [
+        "2026-10-12T00:00:00Z",
+        "2026-10-16T12:00:00Z"
+      ],
+      "event_id": "H3-FIXED-17-20-candidate-v1",
+      "executed": false,
+      "kind": "same_event_fixed_absolute_horizon_information_comparison",
+      "tier": "secondary"
+    },
+    {
+      "cutoffs": [
+        "2026-10-13T12:00:00Z",
+        "2026-10-15T00:00:00Z"
+      ],
+      "event_id": "H3-FIXED-17-20-candidate-v1",
+      "executed": false,
+      "kind": "same_event_fixed_absolute_horizon_information_comparison",
+      "tier": "secondary"
+    },
+    {
+      "cutoffs": [
+        "2026-10-13T12:00:00Z",
+        "2026-10-16T12:00:00Z"
+      ],
+      "event_id": "H3-FIXED-17-20-candidate-v1",
+      "executed": false,
+      "kind": "same_event_fixed_absolute_horizon_information_comparison",
+      "tier": "secondary"
+    },
+    {
+      "cutoffs": [
+        "2026-10-15T00:00:00Z",
+        "2026-10-16T12:00:00Z"
+      ],
+      "event_id": "H3-FIXED-17-20-candidate-v1",
+      "executed": false,
+      "kind": "same_event_fixed_absolute_horizon_information_comparison",
+      "tier": "secondary"
+    }
+  ],
+  "scientific_analysis_addenda_and_authorization_required_before_outcomes": true,
+  "sensitivity_branches": {
+    "identity": [
+      {
+        "id": "I-A",
+        "label": "strict_catalog_object_only",
+        "scope": "Catalog objects 68762 and 59103 only; no Cosmos 2612 alias assumption"
+      },
+      {
+        "id": "I-B",
+        "label": "provisional_alias_and_episode_label",
+        "scope": "Catalog objects 68762/59103 with provisional Cosmos 2612 / ICEYE-X36 label; continuity, command and purpose unresolved"
+      }
+    ],
+    "source_availability": [
+      {
+        "id": "S-A",
+        "label": "dated_document_primary",
+        "policy": "dated_document_v1",
+        "scope": "Reviewed version-integrity assumptions; unverified passages withheld"
+      },
+      {
+        "id": "S-B",
+        "label": "strict_independent_capture_sensitivity",
+        "policy": "strict_independent_capture_v1",
+        "scope": "Requires independently timestamped pre-cutoff capture matching exact content hash"
+      },
+      {
+        "id": "S-C",
+        "label": "CSIS_excluded_verified_record_baseline",
+        "policy": "verified_catalog_orbital_primary_only",
+        "scope": "Excludes CSIS and unrecovered analyst/LeoLabs prose completely"
+      }
+    ]
+  },
+  "source_rules": {
+    "CSIS_actual_eligibility": "historical_availability_unresolved",
+    "CSIS_use": "withheld",
+    "actual_qualification_requires_reviewed_version_and_availability_basis": true,
+    "arxiv_2611_29531v1_role": "later_reference_only",
+    "csis_excluded_baseline": "verified_catalog_orbital_primary_only",
+    "exact_use_authorization_separate": true,
+    "facets_required_in_each_source_scenario_and_scientific_export": [
+      "hypothetical_policy_evaluation",
+      "actual_historical_source_qualification",
+      "source_review",
+      "use_specific_scientific_authorization"
+    ],
+    "fidelity_not_source_truth": true,
+    "hypothetical_result_cannot_set_actual_qualification_or_permission": true,
+    "missing_sources_do_not_block_bounded_design_freeze": true,
+    "original_analyst_and_primary_LeoLabs": "unresolved_no_invented_content_or_root_independence",
+    "policy_sensitivity": "strict_independent_capture_v1",
+    "primary_policy": "dated_document_v1"
+  },
+  "status": "proposal_for_explicit_investigator_freeze_decision",
+  "stops": [
+    "no_external_acquisition_under_this_instruction",
+    "no_further_distinct_URL_at_current_ceiling",
+    "hold_freeze_until_author_declaration_scope_decision_and_explicit_approval",
+    "withhold_specific_source_or_use_on_missing_qualification_review_or_permission",
+    "never_report_precision_recall_or_UIR_without_independent_human_reference",
+    "no_models_IOC_numerical_TEAG_or_manuscript_changes",
+    "version_and_review_changes_before_affected_outcomes"
+  ],
+  "supersedes_proposal": "H3-freeze-decision/0.4.0",
+  "version": "H3-freeze-decision/0.4.1"
+}

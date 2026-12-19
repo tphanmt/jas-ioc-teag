@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, benchmark dataset, or reproducibility archive, please cite both the accompanying JAS paper and this fixed release."
+title: "jas-ioc-teag: Mechanism-Specific Prospective Threat Assessment for Co-Orbital RPO (Reproducibility Release)"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: "MIT"
+authors:
+  - family-names: "Phan"
+    given-names: "Tiffany M."
+    affiliation: "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin"
+    email: "tiffanyphan@utexas.edu"
+  - family-names: "Jah"
+    given-names: "Moriba K."
+    affiliation: "Oden Institute & Department of Aerospace Engineering and Engineering Mechanics, The University of Texas at Austin"
+    email: "moriba@utexas.edu"
+keywords:
+  - "Space domain awareness"
+  - "Rendezvous and proximity operations"
+  - "Prospective threat assessment"
+  - "Possibility theory"
+  - "Choquet integral"
+  - "Evidence provenance"
+preferred-citation:
+  type: article
+  title: "Mechanism-Specific Prospective Threat Assessment for Co-Orbital Rendezvous and Proximity Operations"
+  authors:
+    - family-names: "Phan"
+      given-names: "Tiffany M."
+    - family-names: "Jah"
+      given-names: "Moriba K."
+  journal: "The Journal of the Astronautical Sciences"
+  year: 2026

@@ -1,0 +1,41 @@
+[
+  {
+    "decision": null,
+    "required_materials": [
+      "dated versions and archived availability",
+      "AFP original French and translation",
+      "reporting roots",
+      "Parly full speech"
+    ],
+    "review_id": "R1",
+    "reviewer_id": null,
+    "role": "historical_and_multilingual",
+    "status": "pending_not_independently_adjudicated"
+  },
+  {
+    "decision": null,
+    "required_materials": [
+      "raw orbital records and creation metadata",
+      "target-specific contact/effect models",
+      "sensor and control functions",
+      "AMOS angular data and time precision discrepancy"
+    ],
+    "review_id": "R2",
+    "reviewer_id": null,
+    "role": "physical_and_technical",
+    "status": "pending_not_independently_adjudicated"
+  },
+  {
+    "decision": null,
+    "required_materials": [
+      "proposed gates",
+      "hypothesis domain adequacy",
+      "proposition-specific retrospective labels",
+      "no hostile/benign ground truth"
+    ],
+    "review_id": "R3",
+    "reviewer_id": null,
+    "role": "scientific_assessment_adjudication",
+    "status": "pending_not_independently_adjudicated"
+  }
+]

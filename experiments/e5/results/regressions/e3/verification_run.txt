@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "audit_version": "E3-semantic-1.0.0",
+  "assessment_count": 45,
+  "numerical_comparisons": 4137,
+  "semantic_checks": 53436,
+  "maximum_absolute_error": 5.551115123125783e-17,
+  "tolerance": 1e-12,
+  "discrepancies": [],
+  "audited_files": [
+    "assessments.json",
+    "evidence_manifest.json",
+    "graphs.json",
+    "authorization.json",
+    "revisions.json",
+    "numerical_comparisons.csv",
+    "historical_eligibility.csv",
+    "constraint_routing.csv"
+  ],
+  "scope": "Every field in listed result JSONs; every row/column/null in listed CSVs, against declared source inputs and independently reconstructed provenance, qualification, replay, and finite arithmetic.",
+  "not_certified": [
+    "Empirical truth, calibration or scientific authorization of stipulated inputs",
+    "Free-form prose and rendered figures",
+    "Source/archive integrity and runtime logs (separate checks)",
+    "This verifier own generated reports/reference table"
+  ],
+  "oracle": "No primary imports; relational fixed-point graph closure; rational raw fields and Decimal information diagnostics"
+}

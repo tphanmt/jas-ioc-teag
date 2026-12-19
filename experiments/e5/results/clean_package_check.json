@@ -1,0 +1,33 @@
+{
+  "core_audit": "passed_computational_and_reporting_contracts",
+  "core_reports_byte_identical": {
+    "assessment_summaries.md": true,
+    "assessment_summary.csv": true,
+    "blocked_inferences.json": true,
+    "comparisons.json": true,
+    "configuration_manifest.json": true,
+    "configurations.json": true,
+    "historical_sensitivity.json": true,
+    "provenance_graph.json": true,
+    "qualifications.json": true,
+    "retrospective_reference.json": true,
+    "review_packets.json": true,
+    "status_ledger.json": true,
+    "temporal_comparisons.json": true,
+    "validation_tests.json": true
+  },
+  "fresh_extraction": true,
+  "historical_numeric_bounds": "not_authorized",
+  "implementation_version": "E5-1.0.1",
+  "publication_csvs_byte_identical": {
+    "figures/01_historical_availability_data.csv": true,
+    "figures/02_assessment_limits_data.csv": true,
+    "figures/03_retrospective_limits_data.csv": true,
+    "journal_tables/main_assessments.csv": true,
+    "journal_tables/qualified_evidence.csv": true,
+    "journal_tables/retrospective.csv": true
+  },
+  "publication_source_data_audit": "passed_source_data_contract",
+  "scientific_expert_adjudication": "pending",
+  "status": "passed_software_reproduction"
+}

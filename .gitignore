@@ -1,0 +1,34 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Raw Space-Track GP/TLE exports (DO NOT COMMIT per Space-Track User Agreement)
+*spacetrack*.csv
+*gp_history*.csv
+*GP_HISTORY*.csv
+*.tle
+*.TLE
+!experiments/h3_p3a/external_references/SGP4-VER.TLE
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

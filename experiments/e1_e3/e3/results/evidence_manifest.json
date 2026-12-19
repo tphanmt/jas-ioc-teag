@@ -1,0 +1,2976 @@
+[
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation O"
+      }
+    ],
+    "case_id": "P1",
+    "roots": [
+      {
+        "id": "root:O",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "O",
+        "id": "source:O:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:publication1:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:report1",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:announcement",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Same operator announcement"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:publication2:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:report2",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:announcement",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Same operator announcement"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:publication3:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:report3",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:announcement",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Same operator announcement"
+      }
+    ],
+    "case_id": "P2",
+    "roots": [
+      {
+        "id": "root:announcement",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "publication1",
+        "id": "source:publication1:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "publication2",
+        "id": "source:publication2:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "publication3",
+        "id": "source:publication3:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:observation_one"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:one_document:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:observation_one",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:observation_one",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation observation_one"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:observation_two"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:one_document:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:observation_two",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:observation_two",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation observation_two"
+      }
+    ],
+    "case_id": "P3",
+    "roots": [
+      {
+        "id": "root:observation_one",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:observation_two",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "one_document",
+        "id": "source:one_document:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O",
+          "proposition:limited_C"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:maneuver:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:maneuver",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:maneuver",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation maneuver"
+      }
+    ],
+    "case_id": "P4",
+    "roots": [
+      {
+        "id": "root:maneuver",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "maneuver",
+        "id": "source:maneuver:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O_one"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O_one:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O_one",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O_one",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation O_one"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O_two"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O_two:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O_two",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O_two",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation O_two"
+      }
+    ],
+    "case_id": "P5",
+    "roots": [
+      {
+        "id": "root:O_one",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:O_two",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "O_one",
+        "id": "source:O_one:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "O_two",
+        "id": "source:O_two:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:report1"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:report1:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:report1",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:report1",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Unresolved-origin report 1"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:report2"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:report2:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:report2",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:report2",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Unresolved-origin report 2"
+      }
+    ],
+    "case_id": "P6",
+    "roots": [
+      {
+        "id": "root:report1",
+        "independence": "not_inferred_from_identifier",
+        "kind": "unresolved_reporting_origin",
+        "origin": "Unresolved origin; identifier is not proof of an independent observation"
+      },
+      {
+        "id": "root:report2",
+        "independence": "not_inferred_from_identifier",
+        "kind": "unresolved_reporting_origin",
+        "origin": "Unresolved origin; identifier is not proof of an independent observation"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "report1",
+        "id": "source:report1:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "report2",
+        "id": "source:report2:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:report1"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:report1:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:report1",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:report1",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Unresolved-origin report 1"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:report2"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:report2:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:report2",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:report2",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Unresolved-origin report 2"
+      }
+    ],
+    "case_id": "D7",
+    "roots": [
+      {
+        "id": "root:report1",
+        "independence": "not_inferred_from_identifier",
+        "kind": "unresolved_reporting_origin",
+        "origin": "Unresolved origin; identifier is not proof of an independent observation"
+      },
+      {
+        "id": "root:report2",
+        "independence": "not_inferred_from_identifier",
+        "kind": "unresolved_reporting_origin",
+        "origin": "Unresolved origin; identifier is not proof of an independent observation"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "report1",
+        "id": "source:report1:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "report2",
+        "id": "source:report2:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:declared_cooperation",
+          "proposition:actual_nonharmful_intent"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:statement:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:statement",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:statement",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Authenticated operator declaration of a cooperative objective"
+      }
+    ],
+    "case_id": "ASSERT",
+    "roots": [
+      {
+        "id": "root:statement",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "statement",
+        "id": "source:statement:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation O"
+      }
+    ],
+    "case_id": "D1",
+    "roots": [
+      {
+        "id": "root:O",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "O",
+        "id": "source:O:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:publication1:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:report1",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:announcement",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Same operator announcement"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:publication2:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:report2",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:announcement",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Same operator announcement"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:publication3:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:report3",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:announcement",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Same operator announcement"
+      }
+    ],
+    "case_id": "D2",
+    "roots": [
+      {
+        "id": "root:announcement",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "publication1",
+        "id": "source:publication1:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "publication2",
+        "id": "source:publication2:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "publication3",
+        "id": "source:publication3:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O1"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O1:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O1",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O1",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation O1"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O2"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O2:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O2",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O2",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation O2"
+      }
+    ],
+    "case_id": "D3",
+    "roots": [
+      {
+        "id": "root:O1",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:O2",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "O1",
+        "id": "source:O1:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "O2",
+        "id": "source:O2:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O",
+          "proposition:limited_C"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:maneuver:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:maneuver",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:maneuver",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation maneuver"
+      }
+    ],
+    "case_id": "D4",
+    "roots": [
+      {
+        "id": "root:maneuver",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "maneuver",
+        "id": "source:maneuver:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:hard_I"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:premise_I:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:premise_I",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:premise_I",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation premise_I"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:hard_O_B"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:premise_O_B:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:premise_O_B",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:premise_O_B",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation premise_O_B"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:hard_C_B"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:premise_C_B:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:premise_C_B",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:premise_C_B",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation premise_C_B"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O_A",
+          "proposition:unsupported_C"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O_A:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O_A",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O_A",
+        "t_available": 10,
+        "t_event": [
+          8,
+          8
+        ],
+        "y_k": "Synthetic observation O_A"
+      }
+    ],
+    "case_id": "D5",
+    "roots": [
+      {
+        "id": "root:premise_I",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:premise_O_B",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:premise_C_B",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:O_A",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "premise_I",
+        "id": "source:premise_I:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "premise_O_B",
+        "id": "source:premise_O_B:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "premise_C_B",
+        "id": "source:premise_C_B:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 10,
+        "document_id": "O_A",
+        "id": "source:O_A:v1",
+        "processed": 11,
+        "published": 10,
+        "retrieved": 10,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:positive"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:positive:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:positive",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:positive",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation positive"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:negative"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:negative:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:negative",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:negative",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation negative"
+      }
+    ],
+    "case_id": "D6",
+    "roots": [
+      {
+        "id": "root:positive",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:negative",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "positive",
+        "id": "source:positive:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "negative",
+        "id": "source:negative:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:joint"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:joint:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:joint",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:joint",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation joint"
+      }
+    ],
+    "case_id": "D8",
+    "roots": [
+      {
+        "id": "root:joint",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "joint",
+        "id": "source:joint:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O_A"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O_A:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O_A",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O_A",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation O_A"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:C_A"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:C_A:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:C_A",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:C_A",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation C_A"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:I"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:I:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:I",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:I",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation I"
+      }
+    ],
+    "case_id": "R1",
+    "roots": [
+      {
+        "id": "root:O_A",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:C_A",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:I",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "O_A",
+        "id": "source:O_A:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "C_A",
+        "id": "source:C_A:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "I",
+        "id": "source:I:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models",
+      "R2 shared observation has two explicitly stipulated complete authorizations; unlike D4 this is not maneuver-only evidence"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O",
+          "proposition:C"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:shared:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:shared",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:shared",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic combined observation expressly qualified for access and complete contact-effect functionality"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:I"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:I:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:I",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:I",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation I"
+      }
+    ],
+    "case_id": "R2",
+    "roots": [
+      {
+        "id": "root:shared",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:I",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "shared",
+        "id": "source:shared:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "I",
+        "id": "source:I:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models",
+      "R2 shared observation has two explicitly stipulated complete authorizations; unlike D4 this is not maneuver-only evidence"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O",
+          "proposition:C"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:shared:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:shared",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:shared",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic combined observation expressly qualified for access and complete contact-effect functionality"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:I"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:I:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:I",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:I",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation I"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O_alternative:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O_alternative",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O_alternative",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation O_alternative"
+      }
+    ],
+    "case_id": "R2_ALT",
+    "roots": [
+      {
+        "id": "root:shared",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:I",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:O_alternative",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "shared",
+        "id": "source:shared:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "I",
+        "id": "source:I:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "O_alternative",
+        "id": "source:O_alternative:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O_A"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O_A:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O_A",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O_A",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation O_A"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:C_A"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:C_A:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:C_A",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:C_A",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation C_A"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:I"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:I:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:I",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:I",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation I"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:I_corrected"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:I:v2",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:I_corrected",
+        "mu_k": [
+          "assertion",
+          "nominal"
+        ],
+        "r_k": "root:I_correction",
+        "t_available": 18,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Explicit correction: non-harmful Intent favored"
+      }
+    ],
+    "case_id": "R3",
+    "roots": [
+      {
+        "id": "root:O_A",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:C_A",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:I",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:I_correction",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "O_A",
+        "id": "source:O_A:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "C_A",
+        "id": "source:C_A:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "I",
+        "id": "source:I:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 18,
+        "document_id": "I",
+        "id": "source:I:v2",
+        "processed": 19,
+        "published": 18,
+        "retrieved": 18,
+        "supersedes": [
+          "source:I:v1"
+        ],
+        "version": "v2"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:I"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:I:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:I",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:I",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation I"
+      }
+    ],
+    "case_id": "R4",
+    "roots": [
+      {
+        "id": "root:I",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "I",
+        "id": "source:I:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:hard_I"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:premise_I:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:premise_I",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:premise_I",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation premise_I"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:hard_O_B"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:premise_O_B:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:premise_O_B",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:premise_O_B",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation premise_O_B"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:hard_C_B"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:premise_C_B:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:premise_C_B",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:premise_C_B",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation premise_C_B"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O_A",
+          "proposition:unsupported_C"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O_A:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O_A",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O_A",
+        "t_available": 10,
+        "t_event": [
+          8,
+          8
+        ],
+        "y_k": "Synthetic observation O_A"
+      }
+    ],
+    "case_id": "R5",
+    "roots": [
+      {
+        "id": "root:premise_I",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:premise_O_B",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:premise_C_B",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:O_A",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "premise_I",
+        "id": "source:premise_I:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "premise_O_B",
+        "id": "source:premise_O_B:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "premise_C_B",
+        "id": "source:premise_C_B:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 10,
+        "document_id": "O_A",
+        "id": "source:O_A:v1",
+        "processed": 11,
+        "published": 10,
+        "retrieved": 10,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O_A"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O_A:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O_A",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O_A",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation O_A"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:C_A"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:C_A:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:C_A",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:C_A",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation C_A"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:I"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:I:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:I",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:I",
+        "t_available": 14,
+        "t_event": [
+          8,
+          8
+        ],
+        "y_k": "Synthetic observation I"
+      }
+    ],
+    "case_id": "R6",
+    "roots": [
+      {
+        "id": "root:O_A",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:C_A",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:I",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "O_A",
+        "id": "source:O_A:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "C_A",
+        "id": "source:C_A:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 16,
+        "document_id": "I",
+        "id": "source:I:v1",
+        "processed": 16.5,
+        "published": 14,
+        "retrieved": 16,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O_A"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O_A:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O_A",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O_A",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation O_A"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:C_A"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:C_A:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:C_A",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:C_A",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation C_A"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:I"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:I:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:I",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:I",
+        "t_available": 10,
+        "t_event": [
+          8,
+          8
+        ],
+        "y_k": "Synthetic observation I"
+      }
+    ],
+    "case_id": "R6_RETRO",
+    "roots": [
+      {
+        "id": "root:O_A",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:C_A",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:I",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "O_A",
+        "id": "source:O_A:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "C_A",
+        "id": "source:C_A:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 20,
+        "document_id": "I",
+        "id": "source:I:v1",
+        "processed": 21,
+        "published": 10,
+        "retrieved": 20,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:hard_I"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:premise_I:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:premise_I",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:premise_I",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation premise_I"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:hard_O_B"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:premise_O_B:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:premise_O_B",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:premise_O_B",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation premise_O_B"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:hard_C_B"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:premise_C_B:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:premise_C_B",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:premise_C_B",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation premise_C_B"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:O_A",
+          "proposition:unsupported_C"
+        ],
+        "b_k": [
+          "orbital_conditions"
+        ],
+        "d_k": "source:O_A:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:O_A",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:O_A",
+        "t_available": 10,
+        "t_event": [
+          8,
+          8
+        ],
+        "y_k": "Synthetic observation O_A"
+      }
+    ],
+    "case_id": "R7",
+    "roots": [
+      {
+        "id": "root:premise_I",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:premise_O_B",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:premise_C_B",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:O_A",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "premise_I",
+        "id": "source:premise_I:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "premise_O_B",
+        "id": "source:premise_O_B:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "premise_C_B",
+        "id": "source:premise_C_B:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 10,
+        "document_id": "O_A",
+        "id": "source:O_A:v1",
+        "processed": 11,
+        "published": 10,
+        "retrieved": 10,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "assumptions": [
+      "Fixed absolute assessment scope [0,24] across cutoffs",
+      "K1 compatibility stipulated",
+      "Authorization decisions are synthetic fixture inputs, not machine-inferred truth",
+      "Distinct roots alone do not establish independence of data generation, calibration or models"
+    ],
+    "atomic_evidence": [
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:positive"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:positive:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:positive",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:positive",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation positive"
+      },
+      {
+        "A_k": [
+          "No empirical observation model",
+          "Alternative interpretations retained unless expressly authorized"
+        ],
+        "P_k": [
+          "proposition:negative"
+        ],
+        "b_k": [
+          "synthetic_reference"
+        ],
+        "d_k": "source:negative:v1",
+        "ell_k": [
+          "preserved source span",
+          "stipulated interpretation"
+        ],
+        "id_k": "evidence:negative",
+        "mu_k": [
+          "synthetic_observation",
+          "nominal"
+        ],
+        "r_k": "root:negative",
+        "t_available": 4,
+        "t_event": [
+          2,
+          2
+        ],
+        "y_k": "Synthetic observation negative"
+      }
+    ],
+    "case_id": "R8",
+    "roots": [
+      {
+        "id": "root:positive",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      },
+      {
+        "id": "root:negative",
+        "independence": "not_inferred_from_identifier",
+        "kind": "observation_or_reporting_act",
+        "origin": "stipulated synthetic origin"
+      }
+    ],
+    "sources": [
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "positive",
+        "id": "source:positive:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      },
+      {
+        "access_conditions": "synthetic publicly accessible record; analyst-specific acquisition retained",
+        "acquired": 5,
+        "document_id": "negative",
+        "id": "source:negative:v1",
+        "processed": 6,
+        "published": 4,
+        "retrieved": 5,
+        "supersedes": [],
+        "version": "v1"
+      }
+    ]
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "E1_E4_byte_preservation_mismatches": 0,
+  "E5_audit": {
+    "audit_scope": "Source/excerpt integrity; sealed provisional inputs; eligibility sets; all2048 modal completions; qualification/withholding contracts; full graph; reports/CSV/narrative; review and reference status",
+    "configurations_audited": 70,
+    "empirical_threat_validation": "not_established",
+    "exclusions": "Does not independently adjudicate original-source meaning, translation truth, historical availability assumptions or physical validity",
+    "independent_scientific_review": "pending",
+    "logical_predicate_mismatches": 0,
+    "numerical_accuracy": null,
+    "numerical_accuracy_reason": "No authorized historical numerical outputs",
+    "provisional_propositions": 16,
+    "source_records": 15,
+    "status": "passed_computational_and_reporting_contracts"
+  },
+  "E5_core_corruption_probes": 39,
+  "E5_publication_corruption_probes": 6,
+  "changed_assessment_ids": [
+    "H1_near__strict_archive",
+    "H1_near__assertions_only",
+    "H1_near__no_semantic_transfer",
+    "H2_post__assertions_only",
+    "H2_post__no_semantic_transfer"
+  ],
+  "historical_numeric_calibration": "not_authorized",
+  "implementation_version": "E5-1.0.1",
+  "independent_source_expert_adjudication": "pending",
+  "original_E5_archive_sha256": "916ca69614be84057ce3a51976aab0ae70f120ccacbc139527466a56d79f8f1c",
+  "publication_audit": {
+    "figure_source_csvs": 3,
+    "journal_csvs": 3,
+    "rendered_pixels_and_scientific_prose": "not independently certified",
+    "status": "passed_source_data_contract"
+  },
+  "scientific_status": {
+    "acceptance": "Evidence-limited historical research and computational verification; independent scientific validation and full physical reconstruction incomplete",
+    "comparison_role_counts": {
+      "baseline": 54,
+      "no_op_control": 4,
+      "substantive_alternative": 12
+    },
+    "computationally_incomplete": 0,
+    "counts_overlap": "Logical/qualitative/withheld/evidence-limited/review-pending facets overlap",
+    "evidence_limited": 56,
+    "executed_authorized_numerical": 0,
+    "executed_logical": 56,
+    "executed_qualitative": 48,
+    "execution_counts": {
+      "executed": 56,
+      "not_executed_missing_snapshot": 14
+    },
+    "failed_computation": 0,
+    "failed_software_validation": 0,
+    "independently_adjudicated_reference_count": 0,
+    "missing_or_unvalidated_physical_model": 70,
+    "not_executed": 14,
+    "pending_independent_scientific_adjudication": 70,
+    "provisional_retrospective_counts": {
+      "contradicted": 0,
+      "not_evaluable": 2,
+      "scope_mismatch": 2,
+      "supported": 2,
+      "unresolved": 4
+    },
+    "total_planned_configurations": 70,
+    "withheld_numerical": 70
+  },
+  "status": "passed_computational_contracts_scientific_adjudication_pending",
+  "test_counts": {
+    "e1": {
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "tests": 352
+    },
+    "e2": {
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "tests": 416
+    },
+    "e3": {
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "tests": 154
+    },
+    "e4": {
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "tests": 257
+    },
+    "e5": {
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "tests": 158
+    }
+  },
+  "total_tests": 1337,
+  "unchanged_historical_input_and_corpus_files": true,
+  "unchanged_primary_baseline_records": 54
+}

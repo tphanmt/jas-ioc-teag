@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "audit_version": "E2-output-contract-1.0.1",
+  "stage_records": 187,
+  "scalar_checks": 34181,
+  "reporting_checks": 14482,
+  "maximum_absolute_error": 4.440892098500626e-16,
+  "tolerance": 1e-12,
+  "discrepancies": [],
+  "audited_files": [
+    "stages.json",
+    "stage_summary.csv",
+    "boundary_outcomes.csv",
+    "sensitivity.csv",
+    "raw_scaling.json",
+    "negative_controls.json"
+  ],
+  "scope": "All fields/keys/list lengths in the three primary result JSONs; all rows/columns/nulls in the three primary result CSVs; expected status/reason/ledger values independently reconstructed from declared inputs.",
+  "not_certified": [
+    "Scientific validity of declared inputs/calibration",
+    "Plot pixels and free-form prose",
+    "Execution logs/environment",
+    "Archive/source integrity (separate hash check)",
+    "Independent verifier own generated report/reference outputs"
+  ],
+  "oracle": "Independent rational fields, sorted capacity-increment Choquet sums, Decimal logs; no primary imports"
+}

@@ -1,0 +1,30 @@
+{
+  "TEAG_v13": {
+    "available": true,
+    "claim": "Not a new validation of all TEAG_v13 theory",
+    "locator": "TEAG_v13(1).tex",
+    "read_scope": "Opening theoretical statement; accepted E1-E4 implementation and methodology govern calculation; E5 makes no new numerical fusion"
+  },
+  "codebook": {
+    "status": "Available and used, including registry and original validation scenarios; not an executed semantic reasoner",
+    "validation_scope": "99 design rules,83 subtypes; numerical and empirical mappings pending",
+    "version": "1.0 consolidated design draft"
+  },
+  "methodology": {
+    "file": "Methodology_Specification_Working_Draft_2026-11-15.pdf",
+    "read_sections": [
+      "3.2-3.7",
+      "5-6 accepted definitions",
+      "7",
+      "8",
+      "9.2-9.10"
+    ],
+    "sha256": "b58bdfd8afb0d96bfb8bfd11c62df7957e039e678e1cee2654873c0adce018f3"
+  },
+  "missing": [
+    "historical raw orbital record sets with publication metadata",
+    "independent human/domain adjudication",
+    "target-specific contact/effect models",
+    "historical numerical calibration"
+  ]
+}

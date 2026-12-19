@@ -1,0 +1,522 @@
+[
+  {
+    "A_k": [
+      "Licensing is not proof of target consent, execution or actual exclusive purpose"
+    ],
+    "P_k": [
+      "P01"
+    ],
+    "b_k": [
+      "E3.2"
+    ],
+    "d_k": "S01",
+    "id_k": "e:P01",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "regulator_public_notice",
+    "r_k": "root:FCC20190620",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2019-06-22T12:00:00Z",
+    "t_event": "2019-06-20",
+    "y_k": {
+      "context": "The June21 notice reports a June20 conditional grant for combined-stack TT&C after RPOD and relocation, plus Intelsat orbit-raise and docking authorization. A licensing decision is not flight performance or a universal statement of actual purpose.",
+      "location": "p.1 SAT-AMD-20190207-00008; p.2 SAT-MOD-20190207-00009; retrieved lines24-46",
+      "original_passage_file": "corpus/S01.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Flight status and current contact window not independently reconstructed"
+    ],
+    "P_k": [
+      "P02"
+    ],
+    "b_k": [
+      "E1.1",
+      "E2.1"
+    ],
+    "d_k": "S02",
+    "id_k": "e:P02",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "launch_provider_statement",
+    "r_k": "root:ILSlaunch",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2019-10-10T12:00:00Z",
+    "t_event": "2019-10-09/10",
+    "y_k": {
+      "context": "Provider reports launch/insertion and describes future docking and attitude/orbit control, not completed docking. The release date and separation times span UTC dates; post-launch cutoff is deliberately later.",
+      "location": "paragraphs starting BAIKONUR and MEV-1 will deliver; retrieved lines32-38",
+      "original_passage_file": "corpus/S02.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Plan may coexist with other objectives",
+      "No harmful-effect technical model"
+    ],
+    "P_k": [
+      "P03"
+    ],
+    "b_k": [
+      "E3.1",
+      "E3.5",
+      "E4.2"
+    ],
+    "d_k": "S02",
+    "id_k": "e:P03",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "launch_provider_statement",
+    "r_k": "root:ILSlaunch",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2019-10-10T12:00:00Z",
+    "t_event": "future relative to2019-10-09",
+    "y_k": {
+      "context": "Provider reports launch/insertion and describes future docking and attitude/orbit control, not completed docking. The release date and separation times span UTC dates; post-launch cutoff is deliberately later.",
+      "location": "paragraphs starting BAIKONUR and MEV-1 will deliver; retrieved lines32-38",
+      "original_passage_file": "corpus/S02.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Installed/operational configuration and target force/torque response unresolved"
+    ],
+    "P_k": [
+      "P04"
+    ],
+    "b_k": [
+      "E4.3",
+      "E4.8"
+    ],
+    "d_k": "S03",
+    "id_k": "e:P04",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "sensor_manufacturer_technical_statement",
+    "r_k": "root:JenaMEV",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2019-10-11T12:00:00Z",
+    "t_event": "2019 mission description",
+    "y_k": {
+      "context": "Manufacturer describes MEV navigation sensors, autonomous approach design and claimed precision requirements. This is a component/function assertion, not a validated target-specific force/torque envelope or harmful-contact model.",
+      "location": "sensor paragraph, retrieved lines74-76",
+      "original_passage_file": "corpus/S03.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Issuer statement on SEC archive is not independent technical validation"
+    ],
+    "P_k": [
+      "P05"
+    ],
+    "b_k": [
+      "E3.5"
+    ],
+    "d_k": "S04",
+    "id_k": "e:P05",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "operator_statement_regulatory_archive",
+    "r_k": "root:IntelsatQ32019",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2019-10-30T12:00:00Z",
+    "t_event": "future early2020 from2019-10-29",
+    "y_k": {
+      "context": "Operator reports launch and anticipates future docking. SEC hosting preserves an issuer statement; it does not independently verify engineering claims.",
+      "location": "Business Highlights / Satellite Fleet; search exact phrase anticipated to occur",
+      "original_passage_file": "corpus/S04.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Dependent operator reporting",
+      "Does not establish earlier analyst knowledge or future contact Opportunity"
+    ],
+    "P_k": [
+      "P06"
+    ],
+    "b_k": [
+      "E1.5",
+      "E4.7"
+    ],
+    "d_k": "S05",
+    "id_k": "e:P06",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "operator_release_reproduction",
+    "r_k": "root:NGdock20200226",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2020-02-28T12:00:00Z",
+    "t_event": "2020-02-25T07:15:00Z",
+    "y_k": {
+      "context": "Reproduces reported February25 docking at 02:15 EST and describes combined-stack attitude/orbit maintenance. The currently displayed update date prevents pretending the whole version was already available on February26.",
+      "location": "paragraphs1 and docking-system paragraph; retrieved lines38,46",
+      "original_passage_file": "corpus/S05.txt"
+    }
+  },
+  {
+    "A_k": [
+      "No validated deliberately degrading control input or target effect envelope"
+    ],
+    "P_k": [
+      "P07"
+    ],
+    "b_k": [
+      "E4.2"
+    ],
+    "d_k": "S05",
+    "id_k": "e:P07",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "operator_release_reproduction",
+    "r_k": "root:NGdock20200226",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2020-02-28T12:00:00Z",
+    "t_event": "post-docking design/operation description",
+    "y_k": {
+      "context": "Reproduces reported February25 docking at 02:15 EST and describes combined-stack attitude/orbit maintenance. The currently displayed update date prevents pretending the whole version was already available on February26.",
+      "location": "paragraphs1 and docking-system paragraph; retrieved lines38,46",
+      "original_passage_file": "corpus/S05.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Operator-dependent account; exact original version inaccessible"
+    ],
+    "P_k": [
+      "P08"
+    ],
+    "b_k": [
+      "E3.7",
+      "E7.10"
+    ],
+    "d_k": "S06",
+    "id_k": "e:P08",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "operator_statement_reproduction",
+    "r_k": "root:IntelsatReturn20200417",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2020-04-18T12:00:00Z",
+    "t_event": "by2020-04-17; underlying service transition earlier",
+    "y_k": {
+      "context": "Dated industry-council entry reproduces the operator announcement of returned service after February25 docking. It is not an independent observation of actual purpose.",
+      "location": "dated news entry Intelsat901; retrieved line14",
+      "original_passage_file": "corpus/S06.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Archive online availability not established; no full video-content adjudication"
+    ],
+    "P_k": [
+      "P09"
+    ],
+    "b_k": [
+      "E2.1",
+      "E3.1"
+    ],
+    "d_k": "S07",
+    "id_k": "e:P09",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "fr",
+      "translation": "Address by Florence Parly at the Toulouse Space Centre on 7 September 2018.",
+      "translation_procedure": "research-assistant rendering; bilingual independent review pending"
+    },
+    "mu_k": "official_audiovisual_catalogue",
+    "r_k": "root:ParlySpeech20180907",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": null,
+    "t_event": "2018-09-07",
+    "y_k": {
+      "context": "Catalogue identifies the September7 speech but lists production10/12/2018 in French date convention. Copyright September2018 is not publication proof. The audiovisual content was not transcribed or independently listened to in this task.",
+      "location": "Résumé; production date; identification; retrieved lines230-235,271-291",
+      "original_passage_file": "corpus/S07.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Underlying conduct not independently established",
+      "Mechanism differs from harmful mechanical contact",
+      "Speech copy is not independent tracking evidence"
+    ],
+    "P_k": [
+      "P10"
+    ],
+    "b_k": [
+      "E5.5",
+      "E8.4"
+    ],
+    "d_k": "S08",
+    "id_k": "e:P10",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "fr",
+      "translation": "Trying to listen to one’s neighbours is not merely unfriendly. It is called an act of espionage.",
+      "translation_procedure": "research-assistant rendering; bilingual independent review pending"
+    },
+    "mu_k": "wire_report_of_official_allegation",
+    "r_k": "root:ParlySpeech20180907",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2018-09-08T12:00:00Z",
+    "t_event": "2017 claimed activity;2018-09-07 speech",
+    "y_k": {
+      "context": "AFP attributes an allegation of attempted interception in the preceding year to Parly. Source authenticity and existence of the allegation do not establish actual interception, controlling actor or mechanical-contact purpose.",
+      "location": "AFP byline and quotation paragraph; retrieved lines258-267",
+      "original_passage_file": "corpus/S08.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Shared speech root with AFP and CNES",
+      "No contact-specific purpose or technical proof"
+    ],
+    "P_k": [
+      "P11"
+    ],
+    "b_k": [
+      "E5.5",
+      "E8.4"
+    ],
+    "d_k": "S09",
+    "id_k": "e:P11",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "report_of_official_allegation",
+    "r_k": "root:ParlySpeech20180907",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2018-09-08T12:00:00Z",
+    "t_event": "2018-09-07 reporting of2017 claim",
+    "y_k": {
+      "context": "The report explicitly attributes the allegation. AP and AFP can separately report a speech but do not supply two independent physical observations of the claimed interception.",
+      "location": "lede; retrieved lines123-133",
+      "original_passage_file": "corpus/S09.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Not raw elements with creation dates",
+      "Uncertain burn timing",
+      "Does not establish either contact possibility or global impossibility"
+    ],
+    "P_k": [
+      "P12"
+    ],
+    "b_k": [
+      "E1.3",
+      "E9.6"
+    ],
+    "d_k": "S10",
+    "id_k": "e:P12",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "first_person_orbital_analysis",
+    "r_k": "root:McDowellTLE20180907",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2018-09-08T12:00:00Z",
+    "t_event": "2017-10-20 event;2018-09-07 analysis",
+    "y_k": {
+      "context": "Analyst reports an approximate TLE/SGP4 result, explicitly invites independent recalculation, notes uncertain burn timing and a different nearer neighbor. This is not raw contemporaneously published2017 tracking data or proof of no interception.",
+      "location": "analysis concluding paragraph and neighboring-satellite discussion; retrieved lines12,19",
+      "original_passage_file": "corpus/S10.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Not proof of actual collection target or purpose"
+    ],
+    "P_k": [
+      "P13"
+    ],
+    "b_k": [
+      "E9.8"
+    ],
+    "d_k": "S10",
+    "id_k": "e:P13",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "first_person_orbital_analysis",
+    "r_k": "root:McDowellTLE20180907",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2018-09-08T12:00:00Z",
+    "t_event": "2017 Oct-Jan interval as described",
+    "y_k": {
+      "context": "Analyst reports an approximate TLE/SGP4 result, explicitly invites independent recalculation, notes uncertain burn timing and a different nearer neighbor. This is not raw contemporaneously published2017 tracking data or proof of no interception.",
+      "location": "analysis concluding paragraph and neighboring-satellite discussion; retrieved lines12,19",
+      "original_passage_file": "corpus/S10.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Public availability before docking not established",
+      "Raw frames/line-of-sight distance and contact model unavailable",
+      "Reported angular geometry is not a prospective reachability certificate"
+    ],
+    "P_k": [
+      "P14"
+    ],
+    "b_k": [
+      "E1.3",
+      "E9.5"
+    ],
+    "d_k": "S11",
+    "id_k": "e:P14",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "observing_team_technical_paper",
+    "r_k": "root:DTAPhantomEchoes2020",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": null,
+    "t_event": "2020-02-24 approximately17:30UTC; table ends17:27:10",
+    "y_k": {
+      "context": "DTA observing team reports its February24 optical observations, last angular separation and reduction method. Data were obtained before docking but public dissemination before the selected cutoffs is not established. Approximate angular-to-range conversion is projected separation, not validated contact reachability.",
+      "location": "Summary; Section2/Table1; retrieved lines73-99,247-259",
+      "original_passage_file": "corpus/S11.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Not contemporaneous2017 public evidence",
+      "Same upstream catalog may underlie other accounts",
+      "No full3D contact validation"
+    ],
+    "P_k": [
+      "P15"
+    ],
+    "b_k": [
+      "E1.3",
+      "E9.6"
+    ],
+    "d_k": "S12",
+    "id_k": "e:P15",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "retrospective_derived_orbital_analysis",
+    "r_k": "root:CSISSpaceTrack2022",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": "2022-09-02T12:00:00Z",
+    "t_event": "2017-2020 reconstruction;2022 version",
+    "y_k": {
+      "context": "Retrospective Space-Track TLE/PyEphem visualization reports neighbors by longitude. This is not validated three-dimensional contact geometry. Its date/version cannot be substituted into2017 or2018 snapshots.",
+      "location": "Methodology; retrieved lines125-130",
+      "original_passage_file": "corpus/S12.txt"
+    }
+  },
+  {
+    "A_k": [
+      "Same operator root asP06",
+      "No historical version availability proof"
+    ],
+    "P_k": [
+      "P16"
+    ],
+    "b_k": [
+      "E1.5"
+    ],
+    "d_k": "S13",
+    "id_k": "e:P16",
+    "l_k": {
+      "processed_at=research": "2026-11-18T02:43:46.535470+00:00",
+      "processing_version": "source_grounded_manual_v1",
+      "source_language": "en",
+      "translation": null,
+      "translation_procedure": "not required"
+    },
+    "mu_k": "current_manufacturer_retrospective",
+    "r_k": "root:NGdock20200226",
+    "record_version": 1,
+    "supersedes": null,
+    "t_available": null,
+    "t_event": "2020-02-25 event; current page",
+    "y_k": {
+      "context": "Current manufacturer page retrospectively reports first docking; it also contains later missions. It is not a preserved2020 page or an independent source from the docking announcement.",
+      "location": "Mission Extension Vehicle Services; retrieved line77",
+      "original_passage_file": "corpus/S13.txt"
+    }
+  }
+]
